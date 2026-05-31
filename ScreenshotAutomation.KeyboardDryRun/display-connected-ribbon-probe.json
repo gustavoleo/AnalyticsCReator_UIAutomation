@@ -1,0 +1,77 @@
+{
+  "steps": [
+    {
+      "name": "sources-down-right-enter",
+      "keys": [
+        "Alt+1",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Right",
+        "Enter",
+        "WaitWindow:Connect to repository",
+        "FocusWindow:Connect to repository",
+        "Enter",
+        "Sleep:7000",
+        "F10",
+        "Right",
+        "Down",
+        "Right",
+        "Enter",
+        "Sleep:1500"
+      ],
+      "expected_window_title": "*",
+      "capture_filename": "sources-down-right-enter.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "sources-tab-right-enter",
+      "keys": [
+        "Alt+1",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Right",
+        "Enter",
+        "WaitWindow:Connect to repository",
+        "FocusWindow:Connect to repository",
+        "Enter",
+        "Sleep:7000",
+        "F10",
+        "Right",
+        "Tab",
+        "Right",
+        "Enter",
+        "Sleep:1500"
+      ],
+      "expected_window_title": "*",
+      "capture_filename": "sources-tab-right-enter.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "sources-down-right-right-enter",
+      "keys": [
+        "Alt+1",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Right",
+        "Enter",
+        "WaitWindow:Connect to repository",
+        "FocusWindow:Connect to repository",
+        "Enter",
+        "Sleep:7000",
+        "F10",
+        "Right",
+        "Down",
+        "Right",
+        "Right",
+        "Enter",
+        "Sleep:1500"
+      ],
+      "expected_window_title": "*",
+      "capture_filename": "sources-down-right-right-enter.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}

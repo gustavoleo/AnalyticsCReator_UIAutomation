@@ -1,0 +1,44 @@
+{
+  "steps": [
+    {
+      "name": "01-flow-diagram",
+      "keys": [ "Alt+1", "Enter" ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "01-flow-diagram.snagx",
+      "close_after_capture": false,
+      "timeout_ms": 2000
+    },
+    {
+      "name": "02-new-repository-dialog",
+      "keys": [ "Alt+1", "Right", "Right", "Right", "Enter" ],
+      "expected_window_title": "New repository",
+      "capture_filename": "02-new-repository-dialog.snagx",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "03-connect-to-repository-dialog",
+      "keys": [ "Alt+1", "Right", "Right", "Right", "Right", "Enter" ],
+      "expected_window_title": "Connect to repository",
+      "capture_filename": "03-connect-to-repository-dialog.snagx",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "04-load-project-folder-dialog",
+      "keys": [ "Alt+1", "Right", "Right", "Right", "Right", "Right", "Enter" ],
+      "expected_window_title": "Select AC project folder",
+      "capture_filename": "04-load-project-folder-dialog.snagx",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "05-search-dialog",
+      "keys": [ "Alt+1", "Enter", "Ctrl+F" ],
+      "expected_window_title": "Search",
+      "capture_filename": "05-search-dialog.snagx",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}

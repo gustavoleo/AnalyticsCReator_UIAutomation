@@ -1,0 +1,55 @@
+{
+  "steps": [
+    {
+      "name": "test-sources-connectors",
+      "keys": [
+        "Alt+1",
+        "Ctrl+Tab",
+        "Right",
+        "Enter"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "test-sources-connectors.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "test-dwh-layers",
+      "keys": [
+        "Alt+1",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Right",
+        "Enter"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "test-dwh-layers.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "test-help-about",
+      "keys": [
+        "Alt+1",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Ctrl+Tab",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Enter"
+      ],
+      "expected_window_title": "About",
+      "capture_filename": "test-help-about.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}
