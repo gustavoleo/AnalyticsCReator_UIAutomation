@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 103,
+    "level3": "Lists",
+    "topic": "Transformations",
+    "readiness": "needs_route_recipe",
+    "description": "List transformations",
+    "output_relative_path": "reference-guide\\user-interface\\lists\\transformations"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\transformations",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\transformations\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\transformations\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\transformations\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\transformations\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\transformations\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-legacy-promoted-lists-route-20260601\\reference-guide\\user-interface\\lists\\transformations\\export.png",
+  "original_completion_source": "legacy_png",
+  "original_readiness": "needs_route_recipe",
+  "package_info": {
+    "canvas_width": 3858,
+    "canvas_height": 2118,
+    "page": "{A44FEF95-3D23-4F5C-8303-54F8A0218E65}.json",
+    "background_image": "{A44FEF95-3D23-4F5C-8303-54F8A0218E65}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{A44FEF95-3D23-4F5C-8303-54F8A0218E65}.json",
+    "background_image": "{A44FEF95-3D23-4F5C-8303-54F8A0218E65}.png",
+    "background_size": [
+      3858,
+      2118
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

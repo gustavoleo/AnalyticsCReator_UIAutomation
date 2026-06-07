@@ -1,0 +1,15 @@
+{
+  "manifest_version": 1,
+  "publication_ready": false,
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\source-types\\query\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\source-types\\query\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\source-types\\query\\export.png",
+  "completion_source": "snagit_package_from_evidence_png",
+  "original_completion_source": "native_fullscreen_capture",
+  "original_readiness": "manual_entity_type_native_fullscreen",
+  "reviewer_notes": [
+    "Editable Snagit package exists for today's all-Snagit packaging gate.",
+    "This row still needs live application recapture before claiming live product evidence unless the original source was already live_snagit.",
+    "Do not mark publication_ready true until editorial review confirms the image is acceptable for the Reference Guide."
+  ]
+}

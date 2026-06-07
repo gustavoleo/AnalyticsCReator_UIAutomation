@@ -1,0 +1,792 @@
+{
+  "target": {
+    "workbook_row": 126,
+    "level1": "Reference Guide",
+    "level2": "User interface",
+    "level3": "Wizards",
+    "level4": "DWH wizard",
+    "slug_path": [
+      "reference-guide",
+      "user-interface",
+      "wizards",
+      "dwh-wizard"
+    ],
+    "output_relative_path": "reference-guide\\user-interface\\wizards\\dwh-wizard",
+    "readiness": "plan_ready",
+    "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-toolbar-file-plan.json",
+    "matched_plan_row_id": "1.8.3",
+    "candidate_plan_sources": [
+      "referenceguide-toolbar-file-plan.json:1.8.3"
+    ],
+    "notes": [],
+    "screen_plan": {
+      "row_id": "1.8.3",
+      "screen_name": "DWH Wizard",
+      "module": "Wizards",
+      "hints": {
+        "tree_path": [
+          "File"
+        ],
+        "shortcut": [],
+        "expected_controls": [
+          "Cancel"
+        ],
+        "expected_control_types": [],
+        "expected_automation_ids": [
+          "cmdBack"
+        ],
+        "use_only_expected_controls": true,
+        "require_expected_control_match": true,
+        "require_selected_navigation": false
+      },
+      "actions": [
+        {
+          "kind": "Invoke",
+          "name": "DWH Wizard",
+          "control_type": "Button",
+          "match_mode": "Contains",
+          "required": true,
+          "timeout_ms": 4000,
+          "post_action_delay_ms": 600
+        },
+        {
+          "kind": "WaitForWindow",
+          "window_title": "DWH Wizard",
+          "match_mode": "Contains",
+          "required": true,
+          "timeout_ms": 8000,
+          "post_action_delay_ms": 400
+        }
+      ],
+      "capture": {
+        "mode": "Default",
+        "click_strategy": "TitleBarCenter",
+        "retry_click_strategies": [],
+        "selection_settle_ms": 400
+      },
+      "publication": {
+        "snagit_style_version": "wiki-v1"
+      },
+      "reference_guide": {
+        "workbook_row": 126,
+        "level1": "Reference Guide",
+        "level2": "User interface",
+        "level3": "Wizards",
+        "level4": "DWH wizard",
+        "slug_path": [
+          "reference-guide",
+          "user-interface",
+          "wizards",
+          "dwh-wizard"
+        ],
+        "output_relative_path": "reference-guide\\user-interface\\wizards\\dwh-wizard"
+      }
+    }
+  },
+  "status": "draft",
+  "message": "Publication bundle captured. Manual Snagit Step/editorial review is still required.",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\export.png",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\publication-review.json",
+  "screen_result": {
+    "row_id": "1.8.3",
+    "screen_name": "DWH Wizard",
+    "module": "Wizards",
+    "open_result": {
+      "success": true,
+      "method_used": "focus_change",
+      "duration_ms": 47062
+    },
+    "uia_detection": {
+      "window_found": true,
+      "window_title": "Flow diagram     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+      "total_descendants": 1303,
+      "elements_found": [
+        {
+          "name": "cancel",
+          "control_type": "Button",
+          "automation_id": "cmdCancel"
+        },
+        {
+          "name": "cancel",
+          "control_type": "Text"
+        },
+        {
+          "name": "back",
+          "control_type": "Button",
+          "automation_id": "cmdBack"
+        }
+      ],
+      "candidate_controls": [
+        {
+          "control_type": "DataGrid",
+          "automation_id": "dgImport"
+        },
+        {
+          "control_type": "DataGrid",
+          "automation_id": "dgSources"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "dfFilter"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "dfFilterSchema"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "dfFilterTable"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "dfObjectID"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "PART_EditableTextBox"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "txtLockedBy"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cboConnector"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cmbGroup"
+        },
+        {
+          "name": "Classic",
+          "control_type": "RadioButton",
+          "automation_id": "rbClassic"
+        },
+        {
+          "name": "Read metadata from connector",
+          "control_type": "RadioButton",
+          "automation_id": "rbConnector"
+        },
+        {
+          "name": "Mixed Classic/DataVault 2.0",
+          "control_type": "RadioButton",
+          "automation_id": "rbMixed"
+        },
+        {
+          "name": "Use metadata of existing sources",
+          "control_type": "RadioButton",
+          "automation_id": "rbSources"
+        },
+        {
+          "name": "DataVault 2.0",
+          "control_type": "RadioButton",
+          "automation_id": "rbVault2"
+        },
+        {
+          "name": "back",
+          "control_type": "Button",
+          "automation_id": "cmdBack"
+        },
+        {
+          "name": "cancel",
+          "control_type": "Button",
+          "automation_id": "cmdCancel"
+        },
+        {
+          "name": "finish",
+          "control_type": "Button",
+          "automation_id": "cmdFinish"
+        },
+        {
+          "name": "Interrupt",
+          "control_type": "Button",
+          "automation_id": "cmdInterrupt"
+        },
+        {
+          "name": "next",
+          "control_type": "Button",
+          "automation_id": "cmdNext"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "leftall"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "leftone"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "pbBack"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "pbForward"
+        },
+        {
+          "name": "Apply",
+          "control_type": "Button",
+          "automation_id": "pbRefresh"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "rightall"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "rightone"
+        },
+        {
+          "name": "Flow diagram     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+          "control_type": "Text",
+          "automation_id": "titleTextBlock"
+        },
+        {
+          "name": "File",
+          "control_type": "TabItem",
+          "automation_id": "tabFile"
+        },
+        {
+          "name": "Actual date",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "AC_LOG",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "All scripts",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Anonymization",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "ATTRIBUTE_DEFAULT_DISPLAY_FOLDER",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "AUTOCREATED_REFERENCES_USE_FRIENDLY_NAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "AZURE_BLOB_CONNECTION_STRING",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "BinaryToStr",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "COLUMN",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "COLUMNS_ANONYMIZATION_TYPES",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "CONNECTOR",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Connectors",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Core layer",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "CSV_EMPTY_STRING_LENGTH",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "CSV_MIN_STRING_LENGTH",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "CSV_SCAN_ROWS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DACPAC_MODEL_STORAGE_TYPE",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Data warehouse",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Datamart layer",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DATAVAULT2_CREATE_HUBS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Date2ID",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DEFAULT_CALENDAR_MACRO",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DELETE_UNUSED_REFERENCES_ON_DELETE_COLUMNS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DEPLOYMENT",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Deployments",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DEPLOYMENT_CREATE_SUBDIRECTORY",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DEPLOYMENT_DO_NOT_DROP_OBJECT_TYPES",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_INHERIT_TABLECOLUMNS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_INHERIT_TABLES",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_INHERIT_TRANS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_INHERIT_TRANSCOLUMNS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_INHERIT_TRANSTABLES",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_INHERIT_TRANSTABLE_COLUMNS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_PATTERN_CALENDAR_ID",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_PATTERN_DATEFROM",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_PATTERN_DATETO",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_PATTERN_HIST_ID",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_PATTERN_SNAPSHOT_ID",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_PATTERN_STATEMENT",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_SET_SPECIAL",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DESCRIPTION_USE_STATEMENTS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DIAGRAM_NAME_PATTERN",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DIAGRAM_TO_PICTURE_SCALE",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DISPLAYFOLDER_INHERIT_TABLECOLUMNS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DISPLAYFOLDER_INHERIT_TRANSCOLUMNS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DISPLAYFOLDER_INHERIT_TRANSTABLE_COLUMNS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_CALENDAR",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_CALENDAR_FROM",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_CALENDAR_TO",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_CALENDAR_TRANSNAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_DIMNAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_DWHTYPE",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_FACT",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_FACTNAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_FACT_CALENDAR",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_HISTPACKAGENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_HUB_PACKAGENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_HUB_TABLENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_HUB_TRANSNAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_IMPPACKAGENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_LINKSAT_TRANSNAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_LINK_PACKAGENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_LINK_TABLENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_LINK_TRANSNAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_PREDEFINED_TRANSFORMATIONS",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_SAP_DELTAQ",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_SAP_ODP",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_SAP_TABLES",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_SAT_PACKAGENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_SAT_TABLENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_SAT_TRANSNAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_SNAPSHOT",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_TABLENAME",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWHWIZARD_TABLESPERPACKAGE",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWH_COLUMNS_NOTNULL_AS_NULL",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWH_CREATE_REFERENCES",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "DWH_METADATA_IN_EXTENDED_PROPERTIES",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Export",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "External",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Filters",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Galaxies",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Galaxy",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "GALAXY",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "GetVaultHash",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "GROUP",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Groups",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Hierarchies",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "HIERARCHY",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "HierarchyToString",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "HIERARCHY_COLUMN",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Historization",
+          "control_type": "TreeItem"
+        }
+      ],
+      "missing_elements": [],
+      "stability": {
+        "consistent": true,
+        "first_scan_count": 1303,
+        "second_scan_count": 1303,
+        "difference_count": 0
+      }
+    },
+    "validation": {
+      "title_match": false,
+      "selected_navigation_match": false,
+      "expected_control_match": true,
+      "control_match": true,
+      "target_element_found": true
+    },
+    "classification": {
+      "automatable": "full",
+      "confidence": "high"
+    },
+    "limitations": [
+      "Detected 273 interactive controls without AutomationId.",
+      "Custom-rendered or canvas-like controls were detected; UIA coverage may be incomplete."
+    ],
+    "recommendation": "Use focus-based navigation sparingly; the screen is reachable but less explicit than tree or shortcut navigation.",
+    "diagnostics": {
+      "duration_ms": 64435,
+      "capture_preparation": {
+        "attempted": true,
+        "success": true,
+        "method": "ctrl_add",
+        "zoom_steps": 4,
+        "note": "Sent Ctrl\u002BAdd 4 times to zoom the Reference Guide flow diagram before capture."
+      },
+      "cleanup": {
+        "attempted": true,
+        "success": true,
+        "method": "dismissal_control",
+        "note": "Invoked \u0027Close\u0027 with InvokePattern."
+      },
+      "fallback_used": "focus_change",
+      "retry_count": 1,
+      "preflight": {
+        "profile_name": "certified-dual-monitor",
+        "passed": false,
+        "actual_displays": [
+          {
+            "DeviceName": "\\\\.\\DISPLAY1",
+            "Primary": false,
+            "Left": -3640,
+            "Top": 226,
+            "Width": 2560,
+            "Height": 1440,
+            "WorkingLeft": -3640,
+            "WorkingTop": 226,
+            "WorkingWidth": 2560,
+            "WorkingHeight": 1368,
+            "ScalePercent": 150
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY9",
+            "Primary": false,
+            "Left": 5760,
+            "Top": 317,
+            "Width": 1024,
+            "Height": 600,
+            "WorkingLeft": 5760,
+            "WorkingTop": 317,
+            "WorkingWidth": 1024,
+            "WorkingHeight": 552,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY2",
+            "Primary": false,
+            "Left": -1080,
+            "Top": 132,
+            "Width": 1080,
+            "Height": 1920,
+            "WorkingLeft": -1080,
+            "WorkingTop": 132,
+            "WorkingWidth": 1080,
+            "WorkingHeight": 1872,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY3",
+            "Primary": false,
+            "Left": 3840,
+            "Top": 237,
+            "Width": 1920,
+            "Height": 1080,
+            "WorkingLeft": 3840,
+            "WorkingTop": 237,
+            "WorkingWidth": 1920,
+            "WorkingHeight": 1032,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY5",
+            "Primary": true,
+            "Left": 0,
+            "Top": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "WorkingLeft": 0,
+            "WorkingTop": 0,
+            "WorkingWidth": 3840,
+            "WorkingHeight": 2088,
+            "ScalePercent": 150
+          }
+        ],
+        "checks": [
+          {
+            "name": "interactive_windows_session",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "target_executable_exists",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "capture_display_profile",
+            "passed": false,
+            "message": "The configured capture display did not match the certified profile. Actual displays: \\\\.\\DISPLAY1 [-3640,226 2560x1440] working 2560x1368 scale 150%; \\\\.\\DISPLAY9 [5760,317 1024x600] working 1024x552 scale 100%; \\\\.\\DISPLAY2 [-1080,132 1080x1920] working 1080x1872 scale 100%; \\\\.\\DISPLAY3 [3840,237 1920x1080] working 1920x1032 scale 100%; \\\\.\\DISPLAY5 [0,0 3840x2160] working 3840x2088 scale 150% primary"
+          },
+          {
+            "name": "operator_display_profile",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "snagit_watch_dir",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "snagit_exe",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "single_target_process",
+            "passed": true,
+            "message": "ok"
+          }
+        ]
+      }
+    },
+    "capture": {
+      "enabled": true,
+      "attempted": true,
+      "success": true,
+      "method": "snagit_hotkey",
+      "source_file": "C:\\Users\\lainoborgo\\Documents\\Snagit\\2026-06-01_18-25-41.snagx",
+      "output_file": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\_capture\\exports\\1.8.3-dwh-wizard.png",
+      "publication": {
+        "managed_source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\_capture\\snagit-source\\1.8.3-dwh-wizard.snagx",
+        "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\wizards\\dwh-wizard\\_capture\\exports\\1.8.3-dwh-wizard.png",
+        "status": "draft",
+        "publication_ready": false,
+        "errors": []
+      },
+      "duration_ms": 1077,
+      "note": "Snagit hotkey triggered, the editable .snagx package was preserved, and a managed PNG export was written."
+    },
+    "placement": {
+      "attempted": true,
+      "success": false,
+      "note": "Configured capture display was not found."
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 22,
+    "level3": "Navigation tree",
+    "topic": "Hierarchies",
+    "readiness": "needs_route_recipe",
+    "description": "Description of sub-elements and their context ment",
+    "output_relative_path": "reference-guide\\user-interface\\navigation-tree\\hierarchies"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\hierarchies",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\hierarchies\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\hierarchies\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\hierarchies\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\hierarchies\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\hierarchies\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-legacy-promoted-toolbar-navtree-20260601\\reference-guide\\user-interface\\navigation-tree\\hierarchies\\export.png",
+  "original_completion_source": "legacy_png",
+  "original_readiness": "needs_route_recipe",
+  "package_info": {
+    "canvas_width": 3858,
+    "canvas_height": 2118,
+    "page": "{6E3458AB-C4DB-4088-97D6-061CD8CE057A}.json",
+    "background_image": "{6E3458AB-C4DB-4088-97D6-061CD8CE057A}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{6E3458AB-C4DB-4088-97D6-061CD8CE057A}.json",
+    "background_image": "{6E3458AB-C4DB-4088-97D6-061CD8CE057A}.png",
+    "background_size": [
+      3858,
+      2118
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

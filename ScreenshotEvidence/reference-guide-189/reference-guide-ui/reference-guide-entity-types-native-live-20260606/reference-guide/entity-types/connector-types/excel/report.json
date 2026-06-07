@@ -1,0 +1,17 @@
+﻿{
+    "workbook_row":  142,
+    "sub_section":  "Connector types",
+    "topic":  "Excel",
+    "selected_connector_type":  "Excel",
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\connector-types\\excel\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select Sources tab -\u003e Connectors -\u003e New -\u003e set Connector type dropdown to Excel -\u003e capture the fullscreen"
+}

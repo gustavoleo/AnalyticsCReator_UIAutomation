@@ -1,0 +1,18 @@
+﻿{
+    "workbook_row":  198,
+    "sub_section":  "SQL Script types",
+    "topic":  "Pre-workflow",
+    "requested_script_type_id":  3,
+    "used_unsaved_detail_page":  true,
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\sql-script-types\\pre-workflow\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select ETL tab -\u003e Scripts -\u003e New -\u003e select Script type Pre-workflow -\u003e capture the fullscreen"
+}

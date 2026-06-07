@@ -1,0 +1,46 @@
+screen_id,capture_filename,screen_name,kind,runner_status,display_target,source_caption,source_path
+01,01-flow-diagram.snagx,Flow diagram,main_page,runner-ready,4,Flow diagram,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+02,02-new-repository-dialog.snagx,New repository,dialog,runner-ready,4,New repository,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+03,03-connect-to-repository-dialog.snagx,Connect to repository,dialog,runner-ready,4,Connect to repository,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+04,04-load-project-folder-dialog.snagx,Select AC project folder,folder_dialog,runner-ready,4,Select AC project folder,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+05,05-save-project-folder-dialog.snagx,Save AC project to folder,folder_dialog,runner-ready,4,Save AC project to folder,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+06,06-load-from-file-dialog.snagx,Open,file_dialog,runner-ready,4,Open,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+07,07-save-to-file-dialog.snagx,Save As,file_dialog,runner-ready,4,Save As,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+08,08-load-from-cloud-dialog.snagx,List repositories,dialog,runner-ready,4,List repositories,AnalyticsCreator.Frontend/Dialogs/ListFilesWindow.xaml
+09,09-save-to-cloud-dialog.snagx,List repositories,dialog,runner-ready,4,List repositories,AnalyticsCreator.Frontend/Dialogs/ListFilesWindow.xaml
+10,10-search-dialog.snagx,Search,dialog,runner-ready,4,Search,AnalyticsCreator.Frontend/Dialogs/SearchDialog.xaml
+11,11-reference-diagram.snagx,Reference diagram,main_page,source-mapped,4,Reference diagram,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+12,12-help.snagx,Help,detail_page,source-mapped,4,Help,AnalyticsCreator.Frontend/MainWindow.xaml.cs
+13,13-about.snagx,About,dialog,source-mapped,4,About,AnalyticsCreator.Frontend/Dialogs/About.xaml
+14,14-eula.snagx,End-user license agreement,dialog,source-mapped,4,End-user license agreement,AnalyticsCreator.Frontend/Dialogs/EULAWindow.xaml
+15,15-dwh-settings.snagx,DWH Settings,dialog,source-mapped,4,DWH Settings,AnalyticsCreator.Frontend/Dialogs/DWHsettings.xaml
+16,16-interface-settings.snagx,Interface Settings,dialog,source-mapped,4,Interface Settings,AnalyticsCreator.Frontend/Dialogs/ACSettings.xaml
+17,17-list-connectors.snagx,List connectors,search_page,source-mapped,4,List connectors,AnalyticsCreator.Frontend/SearchPages/SearchConnectors.xaml
+18,18-list-sources.snagx,List Sources,search_page,source-mapped,4,List Sources,AnalyticsCreator.Frontend/SearchPages/SearchSources.xaml
+19,19-list-source-references.snagx,List Source references,search_page,source-mapped,4,List Source references,AnalyticsCreator.Frontend/SearchPages/SearchSrcReferences.xaml
+20,20-list-tables.snagx,List tables,search_page,source-mapped,4,List tables,AnalyticsCreator.Frontend/SearchPages/SearchObjects.xaml
+21,21-list-schemas.snagx,List Schemas,config_page,source-mapped,4,List Schemas,AnalyticsCreator.Frontend/SearchPages/ConfigSchemas.xaml
+22,22-list-layers.snagx,List Layers,config_page,source-mapped,4,List Layers,AnalyticsCreator.Frontend/SearchPages/ConfigLayers.xaml
+23,23-list-indexes.snagx,List Indexes,search_page,source-mapped,4,List Indexes,AnalyticsCreator.Frontend/SearchPages/SearchIndexes.xaml
+24,24-list-references.snagx,List References,search_page,source-mapped,4,List References,AnalyticsCreator.Frontend/SearchPages/SearchReferences.xaml
+25,25-list-transformations.snagx,List Transformations,search_page,source-mapped,4,List Transformations,AnalyticsCreator.Frontend/SearchPages/SearchTransformations.xaml
+26,26-list-imports.snagx,List imports,search_page,source-mapped,4,List imports,AnalyticsCreator.Frontend/SearchPages/SearchImports.xaml
+27,27-list-historizations.snagx,List historizations,search_page,source-mapped,4,List historizations,AnalyticsCreator.Frontend/SearchPages/SearchHist.xaml
+28,28-list-packages.snagx,List Packages,search_page,source-mapped,4,List Packages,AnalyticsCreator.Frontend/SearchPages/SearchPackages.xaml
+29,29-list-deployments.snagx,List deployments,search_page,source-mapped,4,List deployments,AnalyticsCreator.Frontend/SearchPages/SearchDeployments.xaml
+30,30-list-roles.snagx,List Roles,search_page,source-mapped,4,List Roles,AnalyticsCreator.Frontend/SearchPages/SearchRoles.xaml
+31,31-list-partitions.snagx,List Partitions,search_page,source-mapped,4,List Partitions,AnalyticsCreator.Frontend/SearchPages/SearchPartitions.xaml
+32,32-list-galaxies.snagx,List Galaxies,config_page,source-mapped,4,List Galaxies,AnalyticsCreator.Frontend/SearchPages/ConfigGalaxies.xaml
+33,33-list-stars.snagx,List stars,search_page,source-mapped,4,List stars,AnalyticsCreator.Frontend/SearchPages/SearchStars.xaml
+34,34-list-parameters.snagx,List Parameters,search_page,source-mapped,4,List Parameters,AnalyticsCreator.Frontend/SearchPages/SearchParameter.xaml
+35,35-encrypted-strings.snagx,Encrypted Strings,config_page,source-mapped,4,Encrypted Strings,AnalyticsCreator.Frontend/SearchPages/ConfigEncryptedStrings.xaml
+36,36-list-predefined-transformations.snagx,List predefined transformations,search_page,source-mapped,4,List predefined transformations,AnalyticsCreator.Frontend/SearchPages/SearchPredifinedTransformations.xaml
+37,37-list-snapshots.snagx,List snapshots,search_page,source-mapped,4,List snapshots,AnalyticsCreator.Frontend/SearchPages/SearchSnapshots.xaml
+38,38-list-snapshot-groups.snagx,List snapshots,search_page,source-mapped,4,List snapshots,AnalyticsCreator.Frontend/SearchPages/SearchSnapshotGroups.xaml
+39,39-list-macros.snagx,List macros,search_page,source-mapped,4,List macros,AnalyticsCreator.Frontend/SearchPages/SearchMacros.xaml
+40,40-list-object-scripts.snagx,List object scripts,search_page,source-mapped,4,List object scripts,AnalyticsCreator.Frontend/SearchPages/SearchObjectScript.xaml
+41,41-list-hierarchies.snagx,List Hierarchies,search_page,source-mapped,4,List Hierarchies,AnalyticsCreator.Frontend/SearchPages/SearchHierarchies.xaml
+42,42-list-scripts.snagx,List scripts,search_page,source-mapped,4,List scripts,AnalyticsCreator.Frontend/SearchPages/SearchScripts.xaml
+43,43-list-models.snagx,List models,config_page,source-mapped,4,List models,AnalyticsCreator.Frontend/SearchPages/ConfigModels.xaml
+44,44-list-tests.snagx,List tests,config_page,source-mapped,4,List tests,AnalyticsCreator.Frontend/SearchPages/ConfigTests.xaml
+45,45-search-user-groups.snagx,SearchUserGroups,search_page,source-mapped,4,SearchUserGroups,AnalyticsCreator.Frontend/SearchPages/SearchUserGroups.xaml

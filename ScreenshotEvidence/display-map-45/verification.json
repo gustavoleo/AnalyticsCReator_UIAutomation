@@ -1,0 +1,67 @@
+{
+  "status": "success",
+  "started_utc": "2026-05-31T23:04:12.7423887Z",
+  "completed_utc": "2026-05-31T23:22:35.8739144Z",
+  "png_count": 45,
+  "success_steps": 45,
+  "resolved_display": "#4 \\\\.\\DISPLAY5 [0,0 3840x2160] primary",
+  "capture_backend": "display-copy fallback, not Snagit preset",
+  "filename_rule": "reference lower-case screen names with .png extension",
+  "mismatch_count": 9,
+  "mismatches": [
+    {
+      "capture_filename": "04-load-project-folder-dialog.png",
+      "reference_screen": "Select AC project folder",
+      "actual_window_title": "Connect to repository",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "05-save-project-folder-dialog.png",
+      "reference_screen": "Save AC project to folder",
+      "actual_window_title": "Attention!",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "06-load-from-file-dialog.png",
+      "reference_screen": "Open",
+      "actual_window_title": "Select AC project folder",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "07-save-to-file-dialog.png",
+      "reference_screen": "Save As",
+      "actual_window_title": "Select AC project folder",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "09-save-to-cloud-dialog.png",
+      "reference_screen": "List repositories",
+      "actual_window_title": "Attention!",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "11-reference-diagram.png",
+      "reference_screen": "Reference diagram",
+      "actual_window_title": "Flow diagram     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "12-help.png",
+      "reference_screen": "Help",
+      "actual_window_title": "Flow diagram     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "40-list-object-scripts.png",
+      "reference_screen": "List object scripts",
+      "actual_window_title": "List scripts     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    },
+    {
+      "capture_filename": "44-list-tests.png",
+      "reference_screen": "List tests",
+      "actual_window_title": "Flow diagram     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+      "note": "Keyboard route captured a neighboring or closest reachable state; review before publication."
+    }
+  ]
+}

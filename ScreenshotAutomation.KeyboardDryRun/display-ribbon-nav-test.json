@@ -1,0 +1,52 @@
+{
+  "steps": [
+    {
+      "name": "nav-shift-tab-once",
+      "keys": [
+        "Alt+1",
+        "Shift+Tab",
+        "Right"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "nav-shift-tab-once.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "nav-shift-tab-twice",
+      "keys": [
+        "Alt+1",
+        "Shift+Tab",
+        "Shift+Tab",
+        "Right"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "nav-shift-tab-twice.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "nav-f10-right",
+      "keys": [
+        "F10",
+        "Right"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "nav-f10-right.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "nav-alt1-up-right",
+      "keys": [
+        "Alt+1",
+        "Up",
+        "Right"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "nav-alt1-up-right.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}

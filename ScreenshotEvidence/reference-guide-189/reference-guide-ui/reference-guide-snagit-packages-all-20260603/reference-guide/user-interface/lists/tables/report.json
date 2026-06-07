@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 89,
+    "level3": "Lists",
+    "topic": "Tables",
+    "readiness": "plan_ready",
+    "description": "List tables",
+    "output_relative_path": "reference-guide\\user-interface\\lists\\tables"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\tables",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\tables\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\tables\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\tables\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\tables\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\tables\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-legacy-promoted-20260601\\reference-guide\\user-interface\\lists\\tables\\export.png",
+  "original_completion_source": "legacy_png",
+  "original_readiness": "plan_ready",
+  "package_info": {
+    "canvas_width": 3858,
+    "canvas_height": 2118,
+    "page": "{D36273B3-74E3-44F0-9AF3-03007978D862}.json",
+    "background_image": "{D36273B3-74E3-44F0-9AF3-03007978D862}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{D36273B3-74E3-44F0-9AF3-03007978D862}.json",
+    "background_image": "{D36273B3-74E3-44F0-9AF3-03007978D862}.png",
+    "background_size": [
+      3858,
+      2118
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

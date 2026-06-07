@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 173,
+    "level3": "Transformation types",
+    "topic": "Union transformation",
+    "readiness": "manual_entity_type_native_fullscreen",
+    "description": "Union transformation",
+    "output_relative_path": "reference-guide\\entity-types\\transformation-types\\union-transformation"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-entity-types-native-packaged-20260606",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\transformation-types\\union-transformation",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\transformation-types\\union-transformation\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\transformation-types\\union-transformation\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\transformation-types\\union-transformation\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\transformation-types\\union-transformation\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\transformation-types\\union-transformation\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\transformation-types\\union-transformation\\export.png",
+  "original_completion_source": "native_fullscreen_capture",
+  "original_readiness": "manual_entity_type_native_fullscreen",
+  "package_info": {
+    "canvas_width": 3840,
+    "canvas_height": 2160,
+    "page": "{59B4385A-794E-4624-9885-F0A9BA1B518F}.json",
+    "background_image": "{59B4385A-794E-4624-9885-F0A9BA1B518F}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{59B4385A-794E-4624-9885-F0A9BA1B518F}.json",
+    "background_image": "{59B4385A-794E-4624-9885-F0A9BA1B518F}.png",
+    "background_size": [
+      3840,
+      2160
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

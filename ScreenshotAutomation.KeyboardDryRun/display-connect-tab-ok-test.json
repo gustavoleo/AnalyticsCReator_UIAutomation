@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "name": "01-flow-diagram",
+      "keys": [
+        "Alt+1",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Enter",
+        "Sleep:750",
+        "Tab",
+        "Enter",
+        "Sleep:5000",
+        "Alt+1",
+        "Enter"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "01-flow-diagram.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}

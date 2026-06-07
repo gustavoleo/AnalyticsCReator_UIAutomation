@@ -1,0 +1,8 @@
+bin/
+obj/
+*.user
+*.suo
+*.log
+CaptureRunner/Output/screenshots/
+ScreenshotAutomation.KeyboardDryRun/bin/
+ScreenshotAutomation.KeyboardDryRun/obj/

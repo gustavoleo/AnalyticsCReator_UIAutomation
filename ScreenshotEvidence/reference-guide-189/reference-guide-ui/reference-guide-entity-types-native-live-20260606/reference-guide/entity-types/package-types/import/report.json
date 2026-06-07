@@ -1,0 +1,21 @@
+﻿{
+    "workbook_row":  188,
+    "sub_section":  "Package types",
+    "topic":  "Import",
+    "requested_package_type_id":  1,
+    "capture_package_id":  2,
+    "capture_package_name":  "IMP_Northwind1",
+    "used_temporary_repository_state":  false,
+    "original_package_type_id":  1,
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\package-types\\import\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select ETL tab -\u003e Packages -\u003e open package row -\u003e show DetailPackages.xaml with package type Import -\u003e capture the fullscreen"
+}

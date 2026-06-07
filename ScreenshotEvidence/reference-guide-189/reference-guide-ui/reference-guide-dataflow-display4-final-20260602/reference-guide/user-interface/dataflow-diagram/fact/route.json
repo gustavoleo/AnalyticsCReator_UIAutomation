@@ -1,0 +1,107 @@
+{
+  "workbook_row": 42,
+  "level1": "Reference Guide",
+  "level2": "User interface",
+  "level3": "Dataflow diagram",
+  "level4": "Fact",
+  "description": "Facts on the diagram, context menu",
+  "slug_path": [
+    "reference-guide",
+    "user-interface",
+    "dataflow-diagram",
+    "fact"
+  ],
+  "output_relative_path": "reference-guide\\user-interface\\dataflow-diagram\\fact",
+  "readiness": "plan_ready",
+  "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-dataflow-diagram-validated-plan.json",
+  "matched_plan_row_id": "1.4.9",
+  "candidate_plan_sources": [
+    "referenceguide-dataflow-diagram-validated-plan.json:1.4.9"
+  ],
+  "notes": [],
+  "screen_plan": {
+    "row_id": "1.4.9",
+    "screen_name": "Fact",
+    "module": "Dataflow diagram",
+    "hints": {
+      "tree_path": [
+        "Models"
+      ],
+      "shortcut": [],
+      "expected_controls": [
+        "DWH.FACT_Orders"
+      ],
+      "expected_control_types": [],
+      "expected_automation_ids": [
+        "cmbGroup",
+        "leftall",
+        "rightall"
+      ],
+      "use_only_expected_controls": true,
+      "require_expected_control_match": true,
+      "require_selected_navigation": false
+    },
+    "actions": [
+      {
+        "kind": "Invoke",
+        "name": "Dimensions",
+        "control_type": "Button",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      },
+      {
+        "kind": "WaitForWindow",
+        "window_title": "Flow diagram",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 8000,
+        "post_action_delay_ms": 500
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "cmbGroup",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "leftall",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "rightall",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      }
+    ],
+    "capture": {
+      "mode": "Default",
+      "click_strategy": "TitleBarCenter",
+      "retry_click_strategies": [],
+      "selection_settle_ms": 400
+    },
+    "publication": {
+      "snagit_style_version": "wiki-v1"
+    },
+    "reference_guide": {
+      "workbook_row": 42,
+      "level1": "Reference Guide",
+      "level2": "User interface",
+      "level3": "Dataflow diagram",
+      "level4": "Fact",
+      "slug_path": [
+        "reference-guide",
+        "user-interface",
+        "dataflow-diagram",
+        "fact"
+      ],
+      "output_relative_path": "reference-guide\\user-interface\\dataflow-diagram\\fact"
+    }
+  }
+}

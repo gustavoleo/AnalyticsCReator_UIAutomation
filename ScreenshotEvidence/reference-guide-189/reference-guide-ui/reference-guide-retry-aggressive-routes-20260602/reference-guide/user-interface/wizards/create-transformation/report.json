@@ -1,0 +1,824 @@
+{
+  "target": {
+    "workbook_row": 134,
+    "level1": "Reference Guide",
+    "level2": "User interface",
+    "level3": "Wizards",
+    "level4": "Create transformation",
+    "slug_path": [
+      "reference-guide",
+      "user-interface",
+      "wizards",
+      "create-transformation"
+    ],
+    "output_relative_path": "reference-guide\\user-interface\\wizards\\create-transformation",
+    "readiness": "plan_ready",
+    "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-aggressive-route-plan.json",
+    "matched_plan_row_id": "1.8.11",
+    "candidate_plan_sources": [
+      "referenceguide-aggressive-route-plan.json:1.8.11"
+    ],
+    "notes": [],
+    "screen_plan": {
+      "row_id": "1.8.11",
+      "screen_name": "Create transformation",
+      "module": "Wizards",
+      "hints": {
+        "tree_path": [],
+        "shortcut": [],
+        "expected_controls": [
+          "Cancel",
+          "Finish"
+        ],
+        "expected_control_types": [],
+        "expected_automation_ids": [
+          "cmdCancel",
+          "cmdFinish"
+        ],
+        "use_only_expected_controls": true,
+        "require_expected_control_match": true,
+        "require_selected_navigation": false
+      },
+      "actions": [
+        {
+          "kind": "Invoke",
+          "name": "ETL",
+          "control_type": "Text",
+          "match_mode": "Exact",
+          "required": true,
+          "timeout_ms": 4000,
+          "post_action_delay_ms": 500
+        },
+        {
+          "kind": "Invoke",
+          "name": "Transfor- mations",
+          "control_type": "Button",
+          "match_mode": "Exact",
+          "required": true,
+          "timeout_ms": 4000,
+          "post_action_delay_ms": 600
+        },
+        {
+          "kind": "WaitForElement",
+          "automation_id": "dgTransformations",
+          "match_mode": "Contains",
+          "required": true,
+          "timeout_ms": 4000,
+          "post_action_delay_ms": 300
+        },
+        {
+          "kind": "Invoke",
+          "name": "New",
+          "automation_id": "cmdNewTransformation",
+          "control_type": "Button",
+          "match_mode": "Exact",
+          "required": true,
+          "timeout_ms": 4000,
+          "post_action_delay_ms": 700
+        },
+        {
+          "kind": "WaitForElement",
+          "automation_id": "cmdCancel",
+          "match_mode": "Contains",
+          "required": true,
+          "timeout_ms": 4000
+        },
+        {
+          "kind": "WaitForElement",
+          "automation_id": "cmdFinish",
+          "match_mode": "Contains",
+          "required": true,
+          "timeout_ms": 4000
+        }
+      ],
+      "capture": {
+        "mode": "Default",
+        "click_strategy": "TitleBarCenter",
+        "retry_click_strategies": [],
+        "selection_settle_ms": 400
+      },
+      "publication": {
+        "snagit_style_version": "wiki-v1"
+      },
+      "reference_guide": {
+        "workbook_row": 134,
+        "level1": "Reference Guide",
+        "level2": "User interface",
+        "level3": "Wizards",
+        "level4": "Create transformation",
+        "slug_path": [
+          "reference-guide",
+          "user-interface",
+          "wizards",
+          "create-transformation"
+        ],
+        "output_relative_path": "reference-guide\\user-interface\\wizards\\create-transformation"
+      }
+    }
+  },
+  "status": "draft",
+  "message": "Publication bundle captured. Manual Snagit Step/editorial review is still required.",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\export.png",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\publication-review.json",
+  "screen_result": {
+    "row_id": "1.8.11",
+    "screen_name": "Create transformation",
+    "module": "Wizards",
+    "open_result": {
+      "success": true,
+      "method_used": "focus_change",
+      "duration_ms": 26861
+    },
+    "uia_detection": {
+      "window_found": true,
+      "window_title": "List Transformations     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+      "total_descendants": 768,
+      "elements_found": [
+        {
+          "name": "cancel",
+          "control_type": "Button",
+          "automation_id": "cmdCancel"
+        },
+        {
+          "name": "cancel",
+          "control_type": "Text"
+        },
+        {
+          "name": "finish",
+          "control_type": "Button",
+          "automation_id": "cmdFinish"
+        },
+        {
+          "name": "finish",
+          "control_type": "Text"
+        }
+      ],
+      "candidate_controls": [
+        {
+          "control_type": "DataGrid",
+          "automation_id": "dgTransformations"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "dfFilter"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "dfObjectID"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "PART_EditableTextBox"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "txtFilter"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "txtLockedBy"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "txtNewTransName"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "txtPersistTable"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cboMainTable"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cboPersistPackage"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cboSchemas"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cboTransHistTypes"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cboType"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cmbGroup"
+        },
+        {
+          "control_type": "CheckBox",
+          "automation_id": "cbDummy"
+        },
+        {
+          "control_type": "CheckBox",
+          "automation_id": "cbPersist"
+        },
+        {
+          "name": "back",
+          "control_type": "Button",
+          "automation_id": "cmdBack"
+        },
+        {
+          "name": "cancel",
+          "control_type": "Button",
+          "automation_id": "cmdCancel"
+        },
+        {
+          "name": "Delete",
+          "control_type": "Button",
+          "automation_id": "cmdDelete"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "cmdDeleteFilter"
+        },
+        {
+          "name": "Duplicate",
+          "control_type": "Button",
+          "automation_id": "cmdDuplicateTransformation"
+        },
+        {
+          "name": "Search",
+          "control_type": "Button",
+          "automation_id": "cmdFilter"
+        },
+        {
+          "name": "finish",
+          "control_type": "Button",
+          "automation_id": "cmdFinish"
+        },
+        {
+          "name": "New",
+          "control_type": "Button",
+          "automation_id": "cmdNewTransformation"
+        },
+        {
+          "name": "next",
+          "control_type": "Button",
+          "automation_id": "cmdNext"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "leftall"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "leftone"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "rightall"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "rightone"
+        },
+        {
+          "name": "Create unknown member",
+          "control_type": "Text",
+          "automation_id": "lDummy"
+        },
+        {
+          "name": "Main table",
+          "control_type": "Text",
+          "automation_id": "lMainTable"
+        },
+        {
+          "name": "Persist transformation",
+          "control_type": "Text",
+          "automation_id": "lPersist"
+        },
+        {
+          "name": "Persist package",
+          "control_type": "Text",
+          "automation_id": "lPersistPackage"
+        },
+        {
+          "name": "Persist table",
+          "control_type": "Text",
+          "automation_id": "lPersistTable"
+        },
+        {
+          "name": "List Transformations     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+          "control_type": "Text",
+          "automation_id": "titleTextBlock"
+        },
+        {
+          "name": "File",
+          "control_type": "TabItem",
+          "automation_id": "tabFile"
+        },
+        {
+          "name": "Connectors",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Data warehouse",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Deployments",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Filters",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Galaxies",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Groups",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Hierarchies",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Indexes",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Layers",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Macros",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Models",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Object scripts",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Packages",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Parameters",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Partitions",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Predefined transformations",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Roles",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Scripts",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Snapshots",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Test cases",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Maximize",
+          "control_type": "Button"
+        },
+        {
+          "name": "Actual filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "Actual filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "back",
+          "control_type": "Text"
+        },
+        {
+          "name": "cancel",
+          "control_type": "Text"
+        },
+        {
+          "name": "Connectors",
+          "control_type": "Text"
+        },
+        {
+          "name": "Create unknown member",
+          "control_type": "Text"
+        },
+        {
+          "name": "CreateDummyEntry",
+          "control_type": "Text"
+        },
+        {
+          "name": "Data mart",
+          "control_type": "Text"
+        },
+        {
+          "name": "Data warehouse",
+          "control_type": "Text"
+        },
+        {
+          "name": "Delete",
+          "control_type": "Text"
+        },
+        {
+          "name": "Deployment",
+          "control_type": "Text"
+        },
+        {
+          "name": "Deployments",
+          "control_type": "Text"
+        },
+        {
+          "name": "Diagram filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "Diagram filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Calendar",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Categories",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_CustomerCustomerDemo",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_CustomerDemographics",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Customers",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Employees",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_EmployeeTerritories",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Invoices",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Order Details",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Orders",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Products",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Region",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Shippers",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Snapshot",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Suppliers",
+          "control_type": "Text"
+        },
+        {
+          "name": "DIM_Territories",
+          "control_type": "Text"
+        },
+        {
+          "name": "Duplicate",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH",
+          "control_type": "Text"
+        },
+        {
+          "name": "ETL",
+          "control_type": "Text"
+        },
+        {
+          "name": "FACT_Order Details",
+          "control_type": "Text"
+        },
+        {
+          "name": "FACT_Orders",
+          "control_type": "Text"
+        },
+        {
+          "name": "File",
+          "control_type": "Text"
+        },
+        {
+          "name": "Filters",
+          "control_type": "Text"
+        },
+        {
+          "name": "finish",
+          "control_type": "Text"
+        },
+        {
+          "name": "Galaxies",
+          "control_type": "Text"
+        },
+        {
+          "name": "Group",
+          "control_type": "Text"
+        },
+        {
+          "name": "Group",
+          "control_type": "Text"
+        },
+        {
+          "name": "Groups",
+          "control_type": "Text"
+        },
+        {
+          "name": "Help",
+          "control_type": "Text"
+        },
+        {
+          "name": "Hierarchies",
+          "control_type": "Text"
+        },
+        {
+          "name": "Hist Type",
+          "control_type": "Text"
+        },
+        {
+          "name": "Historizing type",
+          "control_type": "Text"
+        },
+        {
+          "name": "Historizing type",
+          "control_type": "Text"
+        },
+        {
+          "name": "Indexes",
+          "control_type": "Text"
+        },
+        {
+          "name": "Layers",
+          "control_type": "Text"
+        },
+        {
+          "name": "List",
+          "control_type": "Text"
+        },
+        {
+          "name": "Locked by",
+          "control_type": "Text"
+        },
+        {
+          "name": "Locked by",
+          "control_type": "Text"
+        },
+        {
+          "name": "Macros",
+          "control_type": "Text"
+        },
+        {
+          "name": "Main table",
+          "control_type": "Text"
+        },
+        {
+          "name": "Models",
+          "control_type": "Text"
+        },
+        {
+          "name": "Name",
+          "control_type": "Text"
+        },
+        {
+          "name": "Name",
+          "control_type": "Text"
+        },
+        {
+          "name": "New",
+          "control_type": "Text"
+        },
+        {
+          "name": "next",
+          "control_type": "Text"
+        },
+        {
+          "name": "Object scripts",
+          "control_type": "Text"
+        },
+        {
+          "name": "Options",
+          "control_type": "Text"
+        },
+        {
+          "name": "Packages",
+          "control_type": "Text"
+        },
+        {
+          "name": "Parameters",
+          "control_type": "Text"
+        }
+      ],
+      "missing_elements": [],
+      "stability": {
+        "consistent": true,
+        "first_scan_count": 768,
+        "second_scan_count": 768,
+        "difference_count": 0
+      }
+    },
+    "validation": {
+      "title_match": false,
+      "selected_navigation_match": false,
+      "expected_control_match": true,
+      "control_match": true,
+      "target_element_found": true
+    },
+    "classification": {
+      "automatable": "full",
+      "confidence": "high"
+    },
+    "limitations": [
+      "Detected 239 interactive controls without AutomationId.",
+      "Custom-rendered or canvas-like controls were detected; UIA coverage may be incomplete."
+    ],
+    "recommendation": "Use focus-based navigation sparingly; the screen is reachable but less explicit than tree or shortcut navigation.",
+    "diagnostics": {
+      "duration_ms": 36864,
+      "cleanup": {
+        "attempted": true,
+        "success": true,
+        "method": "dismissal_control",
+        "note": "Invoked \u0027Close\u0027 with InvokePattern."
+      },
+      "fallback_used": "focus_change",
+      "retry_count": 0,
+      "preflight": {
+        "profile_name": "certified-dual-monitor",
+        "passed": false,
+        "actual_displays": [
+          {
+            "DeviceName": "\\\\.\\DISPLAY1",
+            "Primary": false,
+            "Left": -3640,
+            "Top": 226,
+            "Width": 2560,
+            "Height": 1440,
+            "WorkingLeft": -3640,
+            "WorkingTop": 226,
+            "WorkingWidth": 2560,
+            "WorkingHeight": 1368,
+            "ScalePercent": 150
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY9",
+            "Primary": false,
+            "Left": 5760,
+            "Top": 317,
+            "Width": 1024,
+            "Height": 600,
+            "WorkingLeft": 5760,
+            "WorkingTop": 317,
+            "WorkingWidth": 1024,
+            "WorkingHeight": 552,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY2",
+            "Primary": false,
+            "Left": -1080,
+            "Top": 132,
+            "Width": 1080,
+            "Height": 1920,
+            "WorkingLeft": -1080,
+            "WorkingTop": 132,
+            "WorkingWidth": 1080,
+            "WorkingHeight": 1872,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY3",
+            "Primary": false,
+            "Left": 3840,
+            "Top": 237,
+            "Width": 1920,
+            "Height": 1080,
+            "WorkingLeft": 3840,
+            "WorkingTop": 237,
+            "WorkingWidth": 1920,
+            "WorkingHeight": 1032,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY5",
+            "Primary": true,
+            "Left": 0,
+            "Top": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "WorkingLeft": 0,
+            "WorkingTop": 0,
+            "WorkingWidth": 3840,
+            "WorkingHeight": 2088,
+            "ScalePercent": 150
+          }
+        ],
+        "checks": [
+          {
+            "name": "interactive_windows_session",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "target_executable_exists",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "capture_display_profile",
+            "passed": false,
+            "message": "The configured capture display did not match the certified profile. Actual displays: \\\\.\\DISPLAY1 [-3640,226 2560x1440] working 2560x1368 scale 150%; \\\\.\\DISPLAY9 [5760,317 1024x600] working 1024x552 scale 100%; \\\\.\\DISPLAY2 [-1080,132 1080x1920] working 1080x1872 scale 100%; \\\\.\\DISPLAY3 [3840,237 1920x1080] working 1920x1032 scale 100%; \\\\.\\DISPLAY5 [0,0 3840x2160] working 3840x2088 scale 150% primary"
+          },
+          {
+            "name": "operator_display_profile",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "snagit_watch_dir",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "snagit_exe",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "single_target_process",
+            "passed": true,
+            "message": "ok"
+          }
+        ]
+      }
+    },
+    "capture": {
+      "enabled": true,
+      "attempted": true,
+      "success": true,
+      "method": "snagit_hotkey",
+      "source_file": "C:\\Users\\lainoborgo\\Documents\\Snagit\\2026-06-02_14-23-05.snagx",
+      "output_file": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\_capture\\exports\\1.8.11-create-transformation.png",
+      "publication": {
+        "managed_source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\_capture\\snagit-source\\1.8.11-create-transformation.snagx",
+        "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-aggressive-routes-20260602\\reference-guide\\user-interface\\wizards\\create-transformation\\_capture\\exports\\1.8.11-create-transformation.png",
+        "status": "draft",
+        "publication_ready": false,
+        "errors": []
+      },
+      "duration_ms": 1383,
+      "note": "Snagit hotkey triggered, the editable .snagx package was preserved, and a managed PNG export was written."
+    },
+    "placement": {
+      "attempted": true,
+      "success": false,
+      "note": "Configured capture display was not found."
+    }
+  },
+  "errors": []
+}

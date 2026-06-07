@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 75,
+    "level3": "Lists",
+    "topic": "Encrypted strings",
+    "readiness": "plan_ready",
+    "description": "List/Edit encrypted strings",
+    "output_relative_path": "reference-guide\\user-interface\\lists\\encrypted-strings"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\encrypted-strings",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\encrypted-strings\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\encrypted-strings\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\encrypted-strings\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\encrypted-strings\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\lists\\encrypted-strings\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-legacy-promoted-20260601\\reference-guide\\user-interface\\lists\\encrypted-strings\\export.png",
+  "original_completion_source": "legacy_png",
+  "original_readiness": "plan_ready",
+  "package_info": {
+    "canvas_width": 3858,
+    "canvas_height": 2118,
+    "page": "{15157DA8-E7B7-47F2-8F74-706D5124FF91}.json",
+    "background_image": "{15157DA8-E7B7-47F2-8F74-706D5124FF91}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{15157DA8-E7B7-47F2-8F74-706D5124FF91}.json",
+    "background_image": "{15157DA8-E7B7-47F2-8F74-706D5124FF91}.png",
+    "background_size": [
+      3858,
+      2118
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

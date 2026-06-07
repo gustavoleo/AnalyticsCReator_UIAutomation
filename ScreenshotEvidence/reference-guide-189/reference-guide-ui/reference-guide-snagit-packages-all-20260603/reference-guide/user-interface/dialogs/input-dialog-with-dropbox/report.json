@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 112,
+    "level3": "Dialogs",
+    "topic": "Input dialog with dropbox",
+    "readiness": "needs_harness",
+    "description": "Common input dialog with dropbox",
+    "output_relative_path": "reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-editorial-fallback-127-push-20260603\\reference-guide\\user-interface\\dialogs\\input-dialog-with-dropbox\\export.png",
+  "original_completion_source": "editorial_fallback",
+  "original_readiness": "needs_harness",
+  "package_info": {
+    "canvas_width": 2560,
+    "canvas_height": 1440,
+    "page": "{390CC705-3728-451E-9067-E294A120120D}.json",
+    "background_image": "{390CC705-3728-451E-9067-E294A120120D}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{390CC705-3728-451E-9067-E294A120120D}.json",
+    "background_image": "{390CC705-3728-451E-9067-E294A120120D}.png",
+    "background_size": [
+      2560,
+      1440
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

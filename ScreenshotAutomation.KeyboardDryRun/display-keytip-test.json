@@ -1,0 +1,43 @@
+{
+  "steps": [
+    {
+      "name": "keytip-sources-connectors",
+      "keys": [
+        "Alt",
+        "S",
+        "Sleep:500",
+        "C"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "keytip-sources-connectors.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "keytip-dwh-layers",
+      "keys": [
+        "Alt",
+        "D",
+        "Sleep:500",
+        "L"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "keytip-dwh-layers.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "keytip-help-about",
+      "keys": [
+        "Alt",
+        "H",
+        "Sleep:500",
+        "A"
+      ],
+      "expected_window_title": "About",
+      "capture_filename": "keytip-help-about.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "workbook_row": 126,
+  "level1": "Reference Guide",
+  "level2": "User interface",
+  "level3": "Wizards",
+  "level4": "DWH wizard",
+  "slug_path": [
+    "reference-guide",
+    "user-interface",
+    "wizards",
+    "dwh-wizard"
+  ],
+  "output_relative_path": "reference-guide\\user-interface\\wizards\\dwh-wizard",
+  "readiness": "plan_ready",
+  "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-toolbar-file-plan.json",
+  "matched_plan_row_id": "1.8.3",
+  "candidate_plan_sources": [
+    "referenceguide-toolbar-file-plan.json:1.8.3"
+  ],
+  "notes": [],
+  "screen_plan": {
+    "row_id": "1.8.3",
+    "screen_name": "DWH Wizard",
+    "module": "Wizards",
+    "hints": {
+      "tree_path": [
+        "File"
+      ],
+      "shortcut": [],
+      "expected_controls": [
+        "Cancel"
+      ],
+      "expected_control_types": [],
+      "expected_automation_ids": [
+        "cmdBack"
+      ],
+      "use_only_expected_controls": true,
+      "require_expected_control_match": true,
+      "require_selected_navigation": false
+    },
+    "actions": [
+      {
+        "kind": "Invoke",
+        "name": "DWH Wizard",
+        "control_type": "Button",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000,
+        "post_action_delay_ms": 600
+      },
+      {
+        "kind": "WaitForWindow",
+        "window_title": "DWH Wizard",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 8000,
+        "post_action_delay_ms": 400
+      }
+    ],
+    "capture": {
+      "mode": "Default",
+      "click_strategy": "TitleBarCenter",
+      "retry_click_strategies": [],
+      "selection_settle_ms": 400
+    },
+    "publication": {
+      "snagit_style_version": "wiki-v1"
+    },
+    "reference_guide": {
+      "workbook_row": 126,
+      "level1": "Reference Guide",
+      "level2": "User interface",
+      "level3": "Wizards",
+      "level4": "DWH wizard",
+      "slug_path": [
+        "reference-guide",
+        "user-interface",
+        "wizards",
+        "dwh-wizard"
+      ],
+      "output_relative_path": "reference-guide\\user-interface\\wizards\\dwh-wizard"
+    }
+  }
+}

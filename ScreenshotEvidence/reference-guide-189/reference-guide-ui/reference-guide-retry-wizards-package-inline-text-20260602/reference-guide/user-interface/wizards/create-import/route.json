@@ -1,0 +1,117 @@
+{
+  "workbook_row": 129,
+  "level1": "Reference Guide",
+  "level2": "User interface",
+  "level3": "Wizards",
+  "level4": "Create import",
+  "slug_path": [
+    "reference-guide",
+    "user-interface",
+    "wizards",
+    "create-import"
+  ],
+  "output_relative_path": "reference-guide\\user-interface\\wizards\\create-import",
+  "readiness": "plan_ready",
+  "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-wizards-package-inline-plan.json",
+  "matched_plan_row_id": "1.8.6",
+  "candidate_plan_sources": [
+    "referenceguide-wizards-package-inline-plan.json:1.8.6"
+  ],
+  "notes": [],
+  "screen_plan": {
+    "row_id": "1.8.6",
+    "screen_name": "Create import",
+    "module": "Wizards",
+    "hints": {
+      "tree_path": [],
+      "shortcut": [],
+      "expected_controls": [
+        "cancel",
+        "finish"
+      ],
+      "expected_control_types": [],
+      "expected_automation_ids": [
+        "cmdCancel",
+        "cmdFinish"
+      ],
+      "use_only_expected_controls": true,
+      "require_expected_control_match": true,
+      "require_selected_navigation": false
+    },
+    "actions": [
+      {
+        "kind": "Invoke",
+        "name": "ETL",
+        "control_type": "Text",
+        "match_mode": "Exact",
+        "required": true,
+        "timeout_ms": 4000,
+        "post_action_delay_ms": 500
+      },
+      {
+        "kind": "Invoke",
+        "name": "Imports",
+        "control_type": "Button",
+        "match_mode": "Exact",
+        "required": true,
+        "timeout_ms": 4000,
+        "post_action_delay_ms": 600
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "dgImports",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000,
+        "post_action_delay_ms": 300
+      },
+      {
+        "kind": "Invoke",
+        "name": "New",
+        "automation_id": "cmdNewImport",
+        "control_type": "Button",
+        "match_mode": "Exact",
+        "required": true,
+        "timeout_ms": 4000,
+        "post_action_delay_ms": 700
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "cmdCancel",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "cmdFinish",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      }
+    ],
+    "capture": {
+      "mode": "Default",
+      "click_strategy": "TitleBarCenter",
+      "retry_click_strategies": [],
+      "selection_settle_ms": 400
+    },
+    "publication": {
+      "snagit_style_version": "wiki-v1"
+    },
+    "reference_guide": {
+      "workbook_row": 129,
+      "level1": "Reference Guide",
+      "level2": "User interface",
+      "level3": "Wizards",
+      "level4": "Create import",
+      "slug_path": [
+        "reference-guide",
+        "user-interface",
+        "wizards",
+        "create-import"
+      ],
+      "output_relative_path": "reference-guide\\user-interface\\wizards\\create-import"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_version": "1.0",
+  "row_id": "reference-guide.row-139",
+  "screen_name": "MSSQL",
+  "screen_id": "reference-guide-entity-types-connector-types-mssql",
+  "reference_url": "",
+  "breadcrumb": "Reference Guide \u003E Entity types \u003E Connector types \u003E MSSQL",
+  "screen_target": "MSSQL",
+  "source_type": "manual-entity-types-snagit-import",
+  "annotation_manifest": "",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\export.png",
+  "expected_step_count": 0,
+  "snagit_style_version": "wiki-v1",
+  "status": "draft",
+  "publication_ready": false,
+  "notes": [
+    "Imported from manually recorded Entity types Snagit source.",
+    "Review export.png for publication framing before marking publication_ready true.",
+    "context.mht contains Snagit Steps Recorder context for how this entity type was reached."
+  ],
+  "markers": []
+}

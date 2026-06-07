@@ -1,0 +1,59 @@
+{
+  "steps": [
+    {
+      "name": "file-connect-f10",
+      "keys": [
+        "F10",
+        "Down",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Enter",
+        "Sleep:1500"
+      ],
+      "expected_window_title": "*",
+      "capture_filename": "file-connect-f10.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "file-load-project-f10",
+      "keys": [
+        "F10",
+        "Down",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Enter",
+        "Sleep:1500"
+      ],
+      "expected_window_title": "*",
+      "capture_filename": "file-load-project-f10.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    },
+    {
+      "name": "file-load-from-file-f10",
+      "keys": [
+        "F10",
+        "Down",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Right",
+        "Enter",
+        "Sleep:1500"
+      ],
+      "expected_window_title": "*",
+      "capture_filename": "file-load-from-file-f10.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "workbook_row": 45,
+  "level1": "Reference Guide",
+  "level2": "User interface",
+  "level3": "Dataflow diagram",
+  "level4": "Historization",
+  "description": "Historization (HP icon)",
+  "slug_path": [
+    "reference-guide",
+    "user-interface",
+    "dataflow-diagram",
+    "historization"
+  ],
+  "output_relative_path": "reference-guide\\user-interface\\dataflow-diagram\\historization",
+  "readiness": "plan_ready",
+  "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-dataflow-diagram-validated-plan.json",
+  "matched_plan_row_id": "1.4.12",
+  "candidate_plan_sources": [
+    "referenceguide-dataflow-diagram-validated-plan.json:1.4.12"
+  ],
+  "notes": [],
+  "screen_plan": {
+    "row_id": "1.4.12",
+    "screen_name": "Historization",
+    "module": "Dataflow diagram",
+    "hints": {
+      "tree_path": [
+        "Models"
+      ],
+      "shortcut": [],
+      "expected_controls": [
+        "HP"
+      ],
+      "expected_control_types": [],
+      "expected_automation_ids": [
+        "cmbGroup",
+        "leftall",
+        "rightall"
+      ],
+      "use_only_expected_controls": true,
+      "require_expected_control_match": true,
+      "require_selected_navigation": false
+    },
+    "actions": [
+      {
+        "kind": "Invoke",
+        "name": "Dimensions",
+        "control_type": "Button",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      },
+      {
+        "kind": "WaitForWindow",
+        "window_title": "Flow diagram",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 8000,
+        "post_action_delay_ms": 500
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "cmbGroup",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "leftall",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "rightall",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      }
+    ],
+    "capture": {
+      "mode": "Default",
+      "click_strategy": "TitleBarCenter",
+      "retry_click_strategies": [],
+      "selection_settle_ms": 400
+    },
+    "publication": {
+      "snagit_style_version": "wiki-v1"
+    },
+    "reference_guide": {
+      "workbook_row": 45,
+      "level1": "Reference Guide",
+      "level2": "User interface",
+      "level3": "Dataflow diagram",
+      "level4": "Historization",
+      "slug_path": [
+        "reference-guide",
+        "user-interface",
+        "dataflow-diagram",
+        "historization"
+      ],
+      "output_relative_path": "reference-guide\\user-interface\\dataflow-diagram\\historization"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "manifest_version": "1.0",
+  "row_id": "reference-guide.row-93",
+  "screen_name": "Partitions",
+  "screen_id": "reference-guide-user-interface-lists-partitions",
+  "reference_url": "",
+  "breadcrumb": "Reference Guide \u003E User interface \u003E Lists \u003E Partitions",
+  "screen_target": "List partitions",
+  "source_type": "reference-guide-workbook",
+  "annotation_manifest": "",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\lists\\partitions\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-production-20260601-planready\\reference-guide\\user-interface\\lists\\partitions\\export.png",
+  "expected_step_count": 0,
+  "snagit_style_version": "wiki-v1",
+  "status": "draft",
+  "publication_ready": false,
+  "notes": [
+    "Generated from ReferenceGuideStructure.xlsx. Manual Snagit Step/editorial work is required before approval.",
+    "Do not mark publication_ready true until source.snagx, export.png, and any required wiki callouts have been reviewed."
+  ],
+  "markers": []
+}

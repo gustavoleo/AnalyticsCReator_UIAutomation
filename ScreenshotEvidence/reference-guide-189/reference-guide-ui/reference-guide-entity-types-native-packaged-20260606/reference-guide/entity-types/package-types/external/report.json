@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 194,
+    "level3": "Package types",
+    "topic": "External",
+    "readiness": "manual_entity_type_native_fullscreen",
+    "description": "External",
+    "output_relative_path": "reference-guide\\entity-types\\package-types\\external"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-entity-types-native-packaged-20260606",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\package-types\\external",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\package-types\\external\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\package-types\\external\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\package-types\\external\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\package-types\\external\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\package-types\\external\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\package-types\\external\\export.png",
+  "original_completion_source": "native_fullscreen_capture",
+  "original_readiness": "manual_entity_type_native_fullscreen",
+  "package_info": {
+    "canvas_width": 3840,
+    "canvas_height": 2160,
+    "page": "{85E95B86-5E17-41CD-A9F2-41002B94C3D8}.json",
+    "background_image": "{85E95B86-5E17-41CD-A9F2-41002B94C3D8}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{85E95B86-5E17-41CD-A9F2-41002B94C3D8}.json",
+    "background_image": "{85E95B86-5E17-41CD-A9F2-41002B94C3D8}.png",
+    "background_size": [
+      3840,
+      2160
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

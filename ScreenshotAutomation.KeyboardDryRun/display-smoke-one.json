@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "name": "01-flow-diagram",
+      "keys": [
+        "Esc"
+      ],
+      "expected_window_title": "AnalyticsCreator",
+      "capture_filename": "01-flow-diagram.png",
+      "close_after_capture": true,
+      "timeout_ms": 5000
+    }
+  ]
+}

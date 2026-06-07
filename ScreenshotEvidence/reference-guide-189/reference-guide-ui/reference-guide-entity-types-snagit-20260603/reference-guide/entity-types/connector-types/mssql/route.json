@@ -1,0 +1,17 @@
+{
+  "workbook_row": 139,
+  "level1": "Reference Guide",
+  "level2": "Entity types",
+  "level3": "Connector types",
+  "level4": "MSSQL",
+  "slug_path": [
+    "reference-guide",
+    "entity-types",
+    "connector-types",
+    "mssql"
+  ],
+  "output_relative_path": "reference-guide\\entity-types\\connector-types\\mssql",
+  "readiness": "needs_route_recipe",
+  "candidate_plan_sources": [],
+  "notes": []
+}

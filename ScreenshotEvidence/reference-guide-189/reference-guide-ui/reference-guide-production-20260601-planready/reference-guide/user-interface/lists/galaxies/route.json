@@ -1,0 +1,67 @@
+{
+  "workbook_row": 76,
+  "level1": "Reference Guide",
+  "level2": "User interface",
+  "level3": "Lists",
+  "level4": "Galaxies",
+  "description": "List/Edit galaxies",
+  "slug_path": [
+    "reference-guide",
+    "user-interface",
+    "lists",
+    "galaxies"
+  ],
+  "output_relative_path": "reference-guide\\user-interface\\lists\\galaxies",
+  "readiness": "plan_ready",
+  "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\wave1-startnow-native-plan.json",
+  "matched_plan_row_id": "1.6.2",
+  "candidate_plan_sources": [
+    "wave1-startnow-native-plan.json:1.6.2"
+  ],
+  "notes": [],
+  "screen_plan": {
+    "row_id": "1.6.2",
+    "screen_name": "Galaxies",
+    "module": "Lists",
+    "hints": {
+      "tree_path": [
+        "Galaxies"
+      ],
+      "shortcut": [],
+      "expected_controls": [],
+      "expected_control_types": [],
+      "expected_automation_ids": [
+        "dfFilter",
+        "txtName",
+        "cmdSave"
+      ],
+      "use_only_expected_controls": false,
+      "require_expected_control_match": false,
+      "require_selected_navigation": true
+    },
+    "actions": [],
+    "capture": {
+      "mode": "Default",
+      "click_strategy": "TitleBarCenter",
+      "retry_click_strategies": [],
+      "selection_settle_ms": 400
+    },
+    "publication": {
+      "snagit_style_version": "wiki-v1"
+    },
+    "reference_guide": {
+      "workbook_row": 76,
+      "level1": "Reference Guide",
+      "level2": "User interface",
+      "level3": "Lists",
+      "level4": "Galaxies",
+      "slug_path": [
+        "reference-guide",
+        "user-interface",
+        "lists",
+        "galaxies"
+      ],
+      "output_relative_path": "reference-guide\\user-interface\\lists\\galaxies"
+    }
+  }
+}
