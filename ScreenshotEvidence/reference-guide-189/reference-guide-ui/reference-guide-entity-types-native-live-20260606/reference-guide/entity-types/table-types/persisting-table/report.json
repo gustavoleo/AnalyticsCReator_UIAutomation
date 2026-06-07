@@ -1,0 +1,22 @@
+﻿{
+    "workbook_row":  160,
+    "sub_section":  "Table types",
+    "topic":  "Persisting table",
+    "selected_table_type":  "Persisted table without history",
+    "requested_table_type_id":  5,
+    "capture_table_id":  3,
+    "capture_table_name":  "Categories",
+    "used_temporary_repository_state":  true,
+    "original_table_type_id":  1,
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\table-types\\persisting-table\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select DWH tab -\u003e Tables -\u003e open first table row -\u003e show DetailObjects.xaml with Table type Persisting table -\u003e capture the fullscreen"
+}

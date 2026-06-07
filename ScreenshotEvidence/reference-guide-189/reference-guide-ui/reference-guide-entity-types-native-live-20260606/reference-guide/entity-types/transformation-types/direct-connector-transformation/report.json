@@ -1,0 +1,22 @@
+﻿{
+    "workbook_row":  174,
+    "sub_section":  "Transformation types",
+    "topic":  "Direct-connector transformation",
+    "selected_transformation_type":  "Direct-connector transformation",
+    "requested_transformation_type_id":  6,
+    "capture_transformation_id":  5,
+    "capture_transformation_name":  "DIM_Categories",
+    "used_temporary_repository_state":  true,
+    "original_transformation_type_id":  1,
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\transformation-types\\direct-connector-transformation\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select ETL tab -\u003e Transformations -\u003e open transformation row -\u003e show DetailTransformations.xaml with TransType Direct-connector transformation -\u003e capture the fullscreen"
+}

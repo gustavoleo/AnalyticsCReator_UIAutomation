@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 150,
+    "level3": "Connector types",
+    "topic": "Odata",
+    "readiness": "manual_entity_type_native_fullscreen",
+    "description": "Odata",
+    "output_relative_path": "reference-guide\\entity-types\\connector-types\\odata"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-entity-types-native-packaged-20260606",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\connector-types\\odata",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\connector-types\\odata\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\connector-types\\odata\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\connector-types\\odata\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\connector-types\\odata\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-packaged-20260606\\reference-guide\\entity-types\\connector-types\\odata\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\connector-types\\odata\\export.png",
+  "original_completion_source": "native_fullscreen_capture",
+  "original_readiness": "manual_entity_type_native_fullscreen",
+  "package_info": {
+    "canvas_width": 3840,
+    "canvas_height": 2160,
+    "page": "{8DE7FE03-9420-4852-B095-44338CB58BAE}.json",
+    "background_image": "{8DE7FE03-9420-4852-B095-44338CB58BAE}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{8DE7FE03-9420-4852-B095-44338CB58BAE}.json",
+    "background_image": "{8DE7FE03-9420-4852-B095-44338CB58BAE}.png",
+    "background_size": [
+      3840,
+      2160
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

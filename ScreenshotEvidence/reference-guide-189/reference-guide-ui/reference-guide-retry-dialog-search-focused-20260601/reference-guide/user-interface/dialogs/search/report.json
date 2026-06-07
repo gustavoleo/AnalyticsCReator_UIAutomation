@@ -1,0 +1,846 @@
+{
+  "target": {
+    "workbook_row": 118,
+    "level1": "Reference Guide",
+    "level2": "User interface",
+    "level3": "Dialogs",
+    "level4": "Search",
+    "description": "Common search dialog",
+    "slug_path": [
+      "reference-guide",
+      "user-interface",
+      "dialogs",
+      "search"
+    ],
+    "output_relative_path": "reference-guide\\user-interface\\dialogs\\search",
+    "readiness": "plan_ready",
+    "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-dialogs-search-plan.json",
+    "matched_plan_row_id": "1.7.13",
+    "candidate_plan_sources": [
+      "referenceguide-dialogs-search-plan.json:1.7.13"
+    ],
+    "notes": [],
+    "screen_plan": {
+      "row_id": "1.7.13",
+      "screen_name": "Search",
+      "module": "Dialogs",
+      "hints": {
+        "tree_path": [],
+        "shortcut": [],
+        "expected_controls": [
+          "Cancel",
+          "Find next (F3)",
+          "Find previous (Shift\u002BF3)"
+        ],
+        "expected_control_types": [],
+        "expected_automation_ids": [
+          "pbNext",
+          "pbPrevious"
+        ],
+        "use_only_expected_controls": true,
+        "require_expected_control_match": true,
+        "require_selected_navigation": false
+      },
+      "actions": [
+        {
+          "kind": "SendKeys",
+          "keys": "^{ADD}",
+          "match_mode": "Contains",
+          "required": true,
+          "post_action_delay_ms": 150
+        },
+        {
+          "kind": "SendKeys",
+          "keys": "^{ADD}",
+          "match_mode": "Contains",
+          "required": true,
+          "post_action_delay_ms": 150
+        },
+        {
+          "kind": "SendKeys",
+          "keys": "^{ADD}",
+          "match_mode": "Contains",
+          "required": true,
+          "post_action_delay_ms": 150
+        },
+        {
+          "kind": "SendKeys",
+          "keys": "^{ADD}",
+          "match_mode": "Contains",
+          "required": true,
+          "post_action_delay_ms": 150
+        },
+        {
+          "kind": "SendKeys",
+          "keys": "^{ADD}",
+          "match_mode": "Contains",
+          "required": true,
+          "post_action_delay_ms": 150
+        },
+        {
+          "kind": "SendKeys",
+          "keys": "^{ADD}",
+          "match_mode": "Contains",
+          "required": true,
+          "post_action_delay_ms": 250
+        },
+        {
+          "kind": "Invoke",
+          "name": "File",
+          "automation_id": "tabFile",
+          "control_type": "TabItem",
+          "match_mode": "Exact",
+          "required": true,
+          "timeout_ms": 4000,
+          "post_action_delay_ms": 500
+        },
+        {
+          "kind": "Invoke",
+          "name": "Find on diagram",
+          "control_type": "Button",
+          "match_mode": "Exact",
+          "required": true,
+          "timeout_ms": 4000,
+          "post_action_delay_ms": 600
+        }
+      ],
+      "capture": {
+        "mode": "Default",
+        "click_strategy": "TitleBarCenter",
+        "retry_click_strategies": [],
+        "selection_settle_ms": 400
+      },
+      "publication": {
+        "snagit_style_version": "wiki-v1"
+      },
+      "reference_guide": {
+        "workbook_row": 118,
+        "level1": "Reference Guide",
+        "level2": "User interface",
+        "level3": "Dialogs",
+        "level4": "Search",
+        "slug_path": [
+          "reference-guide",
+          "user-interface",
+          "dialogs",
+          "search"
+        ],
+        "output_relative_path": "reference-guide\\user-interface\\dialogs\\search"
+      }
+    }
+  },
+  "status": "draft",
+  "message": "Publication bundle captured. Manual Snagit Step/editorial review is still required.",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\export.png",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\publication-review.json",
+  "screen_result": {
+    "row_id": "1.7.13",
+    "screen_name": "Search",
+    "module": "Dialogs",
+    "open_result": {
+      "success": true,
+      "method_used": "focus_change",
+      "duration_ms": 14184
+    },
+    "uia_detection": {
+      "window_found": true,
+      "window_title": "Flow diagram     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+      "total_descendants": 518,
+      "elements_found": [
+        {
+          "name": "Cancel",
+          "control_type": "Button"
+        },
+        {
+          "name": "Cancel",
+          "control_type": "Text"
+        },
+        {
+          "name": "Find next (F3)",
+          "control_type": "Button",
+          "automation_id": "pbNext"
+        },
+        {
+          "name": "Find next (F3)",
+          "control_type": "Text"
+        },
+        {
+          "name": "Find previous (Shift\u002BF3)",
+          "control_type": "Button",
+          "automation_id": "pbPrevious"
+        },
+        {
+          "name": "Find previous (Shift\u002BF3)",
+          "control_type": "Text"
+        }
+      ],
+      "candidate_controls": [
+        {
+          "control_type": "Edit",
+          "automation_id": "dfFilter"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "dfObjectID"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "PART_EditableTextBox"
+        },
+        {
+          "control_type": "Edit",
+          "automation_id": "txtLockedBy"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cmbGroup"
+        },
+        {
+          "control_type": "ComboBox",
+          "automation_id": "cmbKeyword"
+        },
+        {
+          "name": "Match case",
+          "control_type": "CheckBox",
+          "automation_id": "cbCaseSensitive"
+        },
+        {
+          "name": "Match whole word",
+          "control_type": "CheckBox",
+          "automation_id": "cbExact"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "leftall"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "leftone"
+        },
+        {
+          "name": "Find next (F3)",
+          "control_type": "Button",
+          "automation_id": "pbNext"
+        },
+        {
+          "name": "Find previous (Shift\u002BF3)",
+          "control_type": "Button",
+          "automation_id": "pbPrevious"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "rightall"
+        },
+        {
+          "control_type": "Button",
+          "automation_id": "rightone"
+        },
+        {
+          "name": "Flow diagram     [HARBOURNE\\ENT_DEV_25]\\[Northwind]",
+          "control_type": "Text",
+          "automation_id": "titleTextBlock"
+        },
+        {
+          "name": "File",
+          "control_type": "TabItem",
+          "automation_id": "tabFile"
+        },
+        {
+          "name": "Connectors",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Data warehouse",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Deployments",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Filters",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Galaxies",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Groups",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Hierarchies",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Indexes",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Layers",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Macros",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Models",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Object scripts",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Packages",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Parameters",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Partitions",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Predefined transformations",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Roles",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Scripts",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Snapshots",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Test cases",
+          "control_type": "TreeItem"
+        },
+        {
+          "name": "Home",
+          "control_type": "Button",
+          "automation_id": "btnHome"
+        },
+        {
+          "name": "Load from file",
+          "control_type": "Button",
+          "automation_id": "btnOpen"
+        },
+        {
+          "name": "Sync DWH",
+          "control_type": "Button",
+          "automation_id": "pbSynchronize"
+        },
+        {
+          "name": "Cancel",
+          "control_type": "Button"
+        },
+        {
+          "name": "Maximize",
+          "control_type": "Button"
+        },
+        {
+          "name": "Actual filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "Actual filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "Backup and Restore",
+          "control_type": "Text"
+        },
+        {
+          "name": "Cancel",
+          "control_type": "Text"
+        },
+        {
+          "name": "Connectors",
+          "control_type": "Text"
+        },
+        {
+          "name": "Core layer",
+          "control_type": "Text"
+        },
+        {
+          "name": "Data mart",
+          "control_type": "Text"
+        },
+        {
+          "name": "Data warehouse",
+          "control_type": "Text"
+        },
+        {
+          "name": "Datamart layer",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Categories",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.CustomerCustomerDemo",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.CustomerDemographics",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Customers",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Employees",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.EmployeeTerritories",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Invoices",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Order Details",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Orders",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Products",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Region",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Shippers",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Suppliers",
+          "control_type": "Text"
+        },
+        {
+          "name": "dbo.Territories",
+          "control_type": "Text"
+        },
+        {
+          "name": "Deployment",
+          "control_type": "Text"
+        },
+        {
+          "name": "Deployments",
+          "control_type": "Text"
+        },
+        {
+          "name": "Diagram filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "Diagram filter",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Calendar",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Categories",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_CustomerCustomerDemo",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_CustomerDemographics",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Customers",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Employees",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_EmployeeTerritories",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Invoices",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Order Details",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Orders",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Products",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Region",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Shippers",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Snapshot",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Suppliers",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.DIM_Territories",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.FACT_Order Details",
+          "control_type": "Text"
+        },
+        {
+          "name": "DWH.FACT_Orders",
+          "control_type": "Text"
+        },
+        {
+          "name": "ETL",
+          "control_type": "Text"
+        },
+        {
+          "name": "File",
+          "control_type": "Text"
+        },
+        {
+          "name": "Filters",
+          "control_type": "Text"
+        },
+        {
+          "name": "Find next (F3)",
+          "control_type": "Text"
+        },
+        {
+          "name": "Find previous (Shift\u002BF3)",
+          "control_type": "Text"
+        },
+        {
+          "name": "Galaxies",
+          "control_type": "Text"
+        },
+        {
+          "name": "Galaxy/Star",
+          "control_type": "Text"
+        },
+        {
+          "name": "Galaxy/Star",
+          "control_type": "Text"
+        },
+        {
+          "name": "Group",
+          "control_type": "Text"
+        },
+        {
+          "name": "Group",
+          "control_type": "Text"
+        },
+        {
+          "name": "Groups",
+          "control_type": "Text"
+        },
+        {
+          "name": "Help",
+          "control_type": "Text"
+        },
+        {
+          "name": "Hierarchies",
+          "control_type": "Text"
+        },
+        {
+          "name": "HP",
+          "control_type": "Text"
+        },
+        {
+          "name": "HP",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Categories",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.CustomerCustomerDemo",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.CustomerDemographics",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Customers",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Employees",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.EmployeeTerritories",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Invoices",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Order Details",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Orders",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Products",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Region",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Shippers",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Suppliers",
+          "control_type": "Text"
+        },
+        {
+          "name": "IMP.Territories",
+          "control_type": "Text"
+        },
+        {
+          "name": "Indexes",
+          "control_type": "Text"
+        },
+        {
+          "name": "IP",
+          "control_type": "Text"
+        },
+        {
+          "name": "IP",
+          "control_type": "Text"
+        },
+        {
+          "name": "Keyword",
+          "control_type": "Text"
+        }
+      ],
+      "missing_elements": [],
+      "stability": {
+        "consistent": true,
+        "first_scan_count": 518,
+        "second_scan_count": 518,
+        "difference_count": 0
+      }
+    },
+    "validation": {
+      "title_match": false,
+      "selected_navigation_match": false,
+      "expected_control_match": true,
+      "control_match": true,
+      "target_element_found": true
+    },
+    "classification": {
+      "automatable": "full",
+      "confidence": "high"
+    },
+    "limitations": [
+      "Detected 61 interactive controls without AutomationId.",
+      "Custom-rendered or canvas-like controls were detected; UIA coverage may be incomplete."
+    ],
+    "recommendation": "Use focus-based navigation sparingly; the screen is reachable but less explicit than tree or shortcut navigation.",
+    "diagnostics": {
+      "duration_ms": 23736,
+      "capture_preparation": {
+        "attempted": true,
+        "success": true,
+        "method": "ctrl_add",
+        "zoom_steps": 4,
+        "note": "Sent Ctrl\u002BAdd 4 times to zoom the Reference Guide flow diagram before capture."
+      },
+      "cleanup": {
+        "attempted": true,
+        "success": true,
+        "method": "dismissal_control",
+        "note": "Invoked \u0027Cancel\u0027 with InvokePattern."
+      },
+      "fallback_used": "focus_change",
+      "retry_count": 0,
+      "preflight": {
+        "profile_name": "certified-dual-monitor",
+        "passed": false,
+        "actual_displays": [
+          {
+            "DeviceName": "\\\\.\\DISPLAY1",
+            "Primary": false,
+            "Left": -3640,
+            "Top": 226,
+            "Width": 2560,
+            "Height": 1440,
+            "WorkingLeft": -3640,
+            "WorkingTop": 226,
+            "WorkingWidth": 2560,
+            "WorkingHeight": 1368,
+            "ScalePercent": 150
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY9",
+            "Primary": false,
+            "Left": 5760,
+            "Top": 317,
+            "Width": 1024,
+            "Height": 600,
+            "WorkingLeft": 5760,
+            "WorkingTop": 317,
+            "WorkingWidth": 1024,
+            "WorkingHeight": 552,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY2",
+            "Primary": false,
+            "Left": -1080,
+            "Top": 132,
+            "Width": 1080,
+            "Height": 1920,
+            "WorkingLeft": -1080,
+            "WorkingTop": 132,
+            "WorkingWidth": 1080,
+            "WorkingHeight": 1872,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY3",
+            "Primary": false,
+            "Left": 3840,
+            "Top": 237,
+            "Width": 1920,
+            "Height": 1080,
+            "WorkingLeft": 3840,
+            "WorkingTop": 237,
+            "WorkingWidth": 1920,
+            "WorkingHeight": 1032,
+            "ScalePercent": 100
+          },
+          {
+            "DeviceName": "\\\\.\\DISPLAY5",
+            "Primary": true,
+            "Left": 0,
+            "Top": 0,
+            "Width": 3840,
+            "Height": 2160,
+            "WorkingLeft": 0,
+            "WorkingTop": 0,
+            "WorkingWidth": 3840,
+            "WorkingHeight": 2088,
+            "ScalePercent": 150
+          }
+        ],
+        "checks": [
+          {
+            "name": "interactive_windows_session",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "target_executable_exists",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "capture_display_profile",
+            "passed": false,
+            "message": "The configured capture display did not match the certified profile. Actual displays: \\\\.\\DISPLAY1 [-3640,226 2560x1440] working 2560x1368 scale 150%; \\\\.\\DISPLAY9 [5760,317 1024x600] working 1024x552 scale 100%; \\\\.\\DISPLAY2 [-1080,132 1080x1920] working 1080x1872 scale 100%; \\\\.\\DISPLAY3 [3840,237 1920x1080] working 1920x1032 scale 100%; \\\\.\\DISPLAY5 [0,0 3840x2160] working 3840x2088 scale 150% primary"
+          },
+          {
+            "name": "operator_display_profile",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "snagit_watch_dir",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "snagit_exe",
+            "passed": true,
+            "message": "ok"
+          },
+          {
+            "name": "single_target_process",
+            "passed": true,
+            "message": "ok"
+          }
+        ]
+      }
+    },
+    "capture": {
+      "enabled": true,
+      "attempted": true,
+      "success": true,
+      "method": "snagit_hotkey",
+      "source_file": "C:\\Users\\lainoborgo\\Documents\\Snagit\\2026-06-01_21-09-11.snagx",
+      "output_file": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\_capture\\exports\\1.7.13-search.png",
+      "publication": {
+        "managed_source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\_capture\\snagit-source\\1.7.13-search.snagx",
+        "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-retry-dialog-search-focused-20260601\\reference-guide\\user-interface\\dialogs\\search\\_capture\\exports\\1.7.13-search.png",
+        "status": "draft",
+        "publication_ready": false,
+        "errors": []
+      },
+      "duration_ms": 1106,
+      "note": "Snagit hotkey triggered, the editable .snagx package was preserved, and a managed PNG export was written."
+    },
+    "placement": {
+      "attempted": true,
+      "success": false,
+      "note": "Configured capture display was not found."
+    }
+  },
+  "errors": []
+}

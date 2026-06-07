@@ -1,0 +1,16 @@
+{
+  "route_type": "snagit_package_from_evidence_png",
+  "route_text": "Build Snagit package from current effective export.png evidence",
+  "original_completion_source": "native_fullscreen_capture",
+  "original_readiness": "manual_entity_type_native_fullscreen",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\connector-types\\excel\\export.png",
+  "note": "Emergency all-Snagit packaging path. This does not claim fresh live application navigation.",
+  "target": {
+    "workbook_row": 142,
+    "level3": "Connector types",
+    "topic": "Excel",
+    "readiness": "manual_entity_type_native_fullscreen",
+    "description": "Excel",
+    "output_relative_path": "reference-guide\\entity-types\\connector-types\\excel"
+  }
+}

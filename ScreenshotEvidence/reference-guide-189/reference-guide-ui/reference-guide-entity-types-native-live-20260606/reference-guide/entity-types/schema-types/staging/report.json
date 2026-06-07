@@ -1,0 +1,17 @@
+﻿{
+    "workbook_row":  204,
+    "sub_section":  "Schema types",
+    "topic":  "Staging",
+    "capture_schema_id":  1,
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\schema-types\\staging\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select DWH tab -\u003e Schemas -\u003e select schema row for Staging -\u003e capture the fullscreen"
+}

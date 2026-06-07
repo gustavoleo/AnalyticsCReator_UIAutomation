@@ -1,0 +1,17 @@
+﻿{
+    "workbook_row":  156,
+    "sub_section":  "Source types",
+    "topic":  "SAP_ODP",
+    "selected_source_type":  "SAP_ODP",
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\source-types\\sap-odp\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select Sources tab -\u003e Sources -\u003e open first source row -\u003e set Source type dropdown to SAP_ODP -\u003e capture the fullscreen"
+}

@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 35,
+    "level3": "Dataflow diagram",
+    "topic": "Search",
+    "readiness": "plan_ready",
+    "description": "How to search",
+    "output_relative_path": "reference-guide\\user-interface\\dataflow-diagram\\search"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\search",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\search\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\search\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\search\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\search\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\search\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-legacy-promoted-dataflow-safe-20260601\\reference-guide\\user-interface\\dataflow-diagram\\search\\export.png",
+  "original_completion_source": "legacy_png",
+  "original_readiness": "plan_ready",
+  "package_info": {
+    "canvas_width": 3858,
+    "canvas_height": 2118,
+    "page": "{422DFB9E-171F-4C74-B24A-CB135F8265BB}.json",
+    "background_image": "{422DFB9E-171F-4C74-B24A-CB135F8265BB}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{422DFB9E-171F-4C74-B24A-CB135F8265BB}.json",
+    "background_image": "{422DFB9E-171F-4C74-B24A-CB135F8265BB}.png",
+    "background_size": [
+      3858,
+      2118
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

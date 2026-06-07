@@ -22,7 +22,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Flow diagram",
       "capture_filename": "01-flow-diagram.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -36,7 +36,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "New repository",
       "capture_filename": "02-new-repository-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -51,7 +51,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Connect to repository",
       "capture_filename": "03-connect-to-repository-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -66,7 +66,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Select AC project folder",
       "capture_filename": "04-load-project-folder-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -91,7 +91,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Save AC project to folder",
       "capture_filename": "05-save-project-folder-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -107,7 +107,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Open",
       "capture_filename": "06-load-from-file-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -133,7 +133,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Save As",
       "capture_filename": "07-save-to-file-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -151,7 +151,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List repositories",
       "capture_filename": "08-load-from-cloud-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -179,7 +179,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List repositories",
       "capture_filename": "09-save-to-cloud-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -201,7 +201,7 @@
         "Ctrl+F",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Search",
       "capture_filename": "10-search-dialog.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -222,7 +222,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Reference diagram",
       "capture_filename": "11-reference-diagram.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -249,7 +249,7 @@
         "Right",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Help",
       "capture_filename": "12-help.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -286,7 +286,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "About",
       "capture_filename": "13-about.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -322,7 +322,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "End-user license agreement",
       "capture_filename": "14-eula.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -352,7 +352,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "DWH Settings",
       "capture_filename": "15-dwh-settings.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -383,7 +383,7 @@
         "Enter",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Interface Settings",
       "capture_filename": "16-interface-settings.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -407,7 +407,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List connectors",
       "capture_filename": "17-list-connectors.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -432,7 +432,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Sources",
       "capture_filename": "18-list-sources.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -458,7 +458,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Source references",
       "capture_filename": "19-list-source-references.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -485,7 +485,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List tables",
       "capture_filename": "20-list-tables.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -511,7 +511,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Schemas",
       "capture_filename": "21-list-schemas.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -536,7 +536,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Layers",
       "capture_filename": "22-list-layers.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -564,7 +564,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Indexes",
       "capture_filename": "23-list-indexes.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -593,7 +593,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List References",
       "capture_filename": "24-list-references.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -624,7 +624,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Transformations",
       "capture_filename": "25-list-transformations.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -653,7 +653,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List imports",
       "capture_filename": "26-list-imports.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -683,7 +683,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List historizations",
       "capture_filename": "27-list-historizations.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -710,7 +710,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Packages",
       "capture_filename": "28-list-packages.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -738,7 +738,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List deployments",
       "capture_filename": "29-list-deployments.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -767,7 +767,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Roles",
       "capture_filename": "30-list-roles.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -797,7 +797,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Partitions",
       "capture_filename": "31-list-partitions.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -823,7 +823,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Galaxies",
       "capture_filename": "32-list-galaxies.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -850,7 +850,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List stars",
       "capture_filename": "33-list-stars.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -882,7 +882,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Parameters",
       "capture_filename": "34-list-parameters.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -915,7 +915,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "Encrypted Strings",
       "capture_filename": "35-encrypted-strings.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -946,7 +946,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List predefined transformations",
       "capture_filename": "36-list-predefined-transformations.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -978,7 +978,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List snapshots",
       "capture_filename": "37-list-snapshots.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1010,7 +1010,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List snapshots",
       "capture_filename": "38-list-snapshot-groups.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1040,7 +1040,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List macros",
       "capture_filename": "39-list-macros.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1068,7 +1068,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List object scripts",
       "capture_filename": "40-list-object-scripts.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1096,7 +1096,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List Hierarchies",
       "capture_filename": "41-list-hierarchies.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1124,7 +1124,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List scripts",
       "capture_filename": "42-list-scripts.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1155,7 +1155,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List models",
       "capture_filename": "43-list-models.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1181,7 +1181,7 @@
         "Right",
         "Sleep:1500"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "List tests",
       "capture_filename": "44-list-tests.png",
       "close_after_capture": true,
       "timeout_ms": 8000
@@ -1210,7 +1210,7 @@
         "Enter",
         "Sleep:2000"
       ],
-      "expected_window_title": "*",
+      "expected_window_title": "SearchUserGroups",
       "capture_filename": "45-search-user-groups.png",
       "close_after_capture": true,
       "timeout_ms": 8000

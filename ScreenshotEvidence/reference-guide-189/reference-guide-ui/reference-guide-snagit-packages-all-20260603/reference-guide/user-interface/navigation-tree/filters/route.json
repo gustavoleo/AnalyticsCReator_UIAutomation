@@ -1,0 +1,16 @@
+{
+  "route_type": "snagit_package_from_evidence_png",
+  "route_text": "Build Snagit package from current effective export.png evidence",
+  "original_completion_source": "legacy_png",
+  "original_readiness": "needs_route_recipe",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-legacy-promoted-toolbar-navtree-20260601\\reference-guide\\user-interface\\navigation-tree\\filters\\export.png",
+  "note": "Emergency all-Snagit packaging path. This does not claim fresh live application navigation.",
+  "target": {
+    "workbook_row": 27,
+    "level3": "Navigation tree",
+    "topic": "Filters",
+    "readiness": "needs_route_recipe",
+    "description": "Description of sub-elements and their context ment",
+    "output_relative_path": "reference-guide\\user-interface\\navigation-tree\\filters"
+  }
+}

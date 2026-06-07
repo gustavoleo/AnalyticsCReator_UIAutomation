@@ -1,0 +1,101 @@
+{
+  "workbook_row": 101,
+  "level1": "Reference Guide",
+  "level2": "User interface",
+  "level3": "Lists",
+  "level4": "Source references",
+  "description": "List source references",
+  "slug_path": [
+    "reference-guide",
+    "user-interface",
+    "lists",
+    "source-references"
+  ],
+  "output_relative_path": "reference-guide\\user-interface\\lists\\source-references",
+  "readiness": "plan_ready",
+  "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\referenceguide-aggressive-route-plan.json",
+  "matched_plan_row_id": "1.6.27",
+  "candidate_plan_sources": [
+    "referenceguide-aggressive-route-plan.json:1.6.27"
+  ],
+  "notes": [],
+  "screen_plan": {
+    "row_id": "1.6.27",
+    "screen_name": "Source references",
+    "module": "Lists",
+    "hints": {
+      "tree_path": [],
+      "shortcut": [],
+      "expected_controls": [
+        "References"
+      ],
+      "expected_control_types": [],
+      "expected_automation_ids": [
+        "dgSrcReferences"
+      ],
+      "use_only_expected_controls": true,
+      "require_expected_control_match": true,
+      "require_selected_navigation": false
+    },
+    "actions": [
+      {
+        "kind": "Invoke",
+        "name": "Home",
+        "automation_id": "btnHome",
+        "control_type": "Button",
+        "match_mode": "Exact",
+        "required": false,
+        "timeout_ms": 2000,
+        "post_action_delay_ms": 500
+      },
+      {
+        "kind": "Invoke",
+        "name": "Sources",
+        "control_type": "Text",
+        "match_mode": "Exact",
+        "required": true,
+        "timeout_ms": 4000,
+        "post_action_delay_ms": 500
+      },
+      {
+        "kind": "Invoke",
+        "name": "References",
+        "control_type": "Button",
+        "match_mode": "Exact",
+        "required": true,
+        "timeout_ms": 4000,
+        "post_action_delay_ms": 500
+      },
+      {
+        "kind": "WaitForElement",
+        "automation_id": "dgSrcReferences",
+        "match_mode": "Contains",
+        "required": true,
+        "timeout_ms": 4000
+      }
+    ],
+    "capture": {
+      "mode": "Default",
+      "click_strategy": "TitleBarCenter",
+      "retry_click_strategies": [],
+      "selection_settle_ms": 400
+    },
+    "publication": {
+      "snagit_style_version": "wiki-v1"
+    },
+    "reference_guide": {
+      "workbook_row": 101,
+      "level1": "Reference Guide",
+      "level2": "User interface",
+      "level3": "Lists",
+      "level4": "Source references",
+      "slug_path": [
+        "reference-guide",
+        "user-interface",
+        "lists",
+        "source-references"
+      ],
+      "output_relative_path": "reference-guide\\user-interface\\lists\\source-references"
+    }
+  }
+}

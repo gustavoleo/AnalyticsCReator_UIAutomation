@@ -1,0 +1,31 @@
+{
+  "manifest_version": "1.0",
+  "generated_utc": "2026-06-06T20:51:52.4837586Z",
+  "target": {
+    "workbook_row": 139,
+    "level1": "Reference Guide",
+    "level2": "Entity types",
+    "level3": "Connector types",
+    "level4": "MSSQL",
+    "slug_path": [
+      "reference-guide",
+      "entity-types",
+      "connector-types",
+      "mssql"
+    ],
+    "output_relative_path": "reference-guide\\entity-types\\connector-types\\mssql",
+    "readiness": "needs_route_recipe",
+    "candidate_plan_sources": [],
+    "notes": []
+  },
+  "status": "draft",
+  "message": "Entity types Snagit recording imported into managed Reference Guide bundle.",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\export.png",
+  "context_mht": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\context.mht",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-snagit-20260603\\reference-guide\\entity-types\\connector-types\\mssql\\publication-review.json",
+  "source_recording": "C:\\Users\\lainoborgo\\Documents\\Snagit\\ Row 139 - Connector types -  MSSQL.snagx"
+}

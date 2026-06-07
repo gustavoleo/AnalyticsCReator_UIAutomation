@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 59,
+    "level3": "Pages",
+    "topic": "Object script",
+    "readiness": "needs_seeded_data",
+    "description": "Add/Edit object script",
+    "output_relative_path": "reference-guide\\user-interface\\pages\\object-script"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\object-script",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\object-script\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\object-script\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\object-script\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\object-script\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\object-script\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-editorial-fallback-127-push-20260603\\reference-guide\\user-interface\\pages\\object-script\\export.png",
+  "original_completion_source": "editorial_fallback",
+  "original_readiness": "needs_seeded_data",
+  "package_info": {
+    "canvas_width": 2560,
+    "canvas_height": 1440,
+    "page": "{EC014728-5346-4408-A209-DC0BC420DA71}.json",
+    "background_image": "{EC014728-5346-4408-A209-DC0BC420DA71}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{EC014728-5346-4408-A209-DC0BC420DA71}.json",
+    "background_image": "{EC014728-5346-4408-A209-DC0BC420DA71}.png",
+    "background_size": [
+      2560,
+      1440
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

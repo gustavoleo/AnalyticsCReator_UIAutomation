@@ -1,0 +1,15 @@
+{
+  "manifest_version": 1,
+  "publication_ready": false,
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\object-groups\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\object-groups\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-editorial-fallback-127-push-20260603\\reference-guide\\user-interface\\dialogs\\object-groups\\export.png",
+  "completion_source": "snagit_package_from_evidence_png",
+  "original_completion_source": "editorial_fallback",
+  "original_readiness": "manual_editorial",
+  "reviewer_notes": [
+    "Editable Snagit package exists for today's all-Snagit packaging gate.",
+    "This row still needs live application recapture before claiming live product evidence unless the original source was already live_snagit.",
+    "Do not mark publication_ready true until editorial review confirms the image is acceptable for the Reference Guide."
+  ]
+}

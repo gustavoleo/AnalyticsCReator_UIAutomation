@@ -1,0 +1,66 @@
+{
+  "workbook_row": 92,
+  "level1": "Reference Guide",
+  "level2": "User interface",
+  "level3": "Lists",
+  "level4": "Parameters",
+  "description": "List/Edit AnalyticsCreator parameters",
+  "slug_path": [
+    "reference-guide",
+    "user-interface",
+    "lists",
+    "parameters"
+  ],
+  "output_relative_path": "reference-guide\\user-interface\\lists\\parameters",
+  "readiness": "plan_ready",
+  "matched_plan_source": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\wave1-first5-snagit-plan.json",
+  "matched_plan_row_id": "1.6.18",
+  "candidate_plan_sources": [
+    "wave1-first5-snagit-plan.json:1.6.18"
+  ],
+  "notes": [],
+  "screen_plan": {
+    "row_id": "1.6.18",
+    "screen_name": "Parameters",
+    "module": "Lists",
+    "hints": {
+      "tree_path": [
+        "Parameters",
+        "List Parameters"
+      ],
+      "shortcut": [],
+      "expected_controls": [
+        "Parameters"
+      ],
+      "expected_control_types": [],
+      "expected_automation_ids": [],
+      "use_only_expected_controls": false,
+      "require_expected_control_match": false,
+      "require_selected_navigation": true
+    },
+    "actions": [],
+    "capture": {
+      "mode": "Default",
+      "click_strategy": "TitleBarCenter",
+      "retry_click_strategies": [],
+      "selection_settle_ms": 400
+    },
+    "publication": {
+      "snagit_style_version": "wiki-v1"
+    },
+    "reference_guide": {
+      "workbook_row": 92,
+      "level1": "Reference Guide",
+      "level2": "User interface",
+      "level3": "Lists",
+      "level4": "Parameters",
+      "slug_path": [
+        "reference-guide",
+        "user-interface",
+        "lists",
+        "parameters"
+      ],
+      "output_relative_path": "reference-guide\\user-interface\\lists\\parameters"
+    }
+  }
+}

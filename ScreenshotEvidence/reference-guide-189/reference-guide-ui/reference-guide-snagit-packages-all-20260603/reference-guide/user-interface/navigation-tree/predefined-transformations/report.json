@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 28,
+    "level3": "Navigation tree",
+    "topic": "Predefined transformations",
+    "readiness": "needs_route_recipe",
+    "description": "Description of sub-elements and their context ment",
+    "output_relative_path": "reference-guide\\user-interface\\navigation-tree\\predefined-transformations"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\predefined-transformations",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\predefined-transformations\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\predefined-transformations\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\predefined-transformations\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\predefined-transformations\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\navigation-tree\\predefined-transformations\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-legacy-promoted-toolbar-navtree-20260601\\reference-guide\\user-interface\\navigation-tree\\predefined-transformations\\export.png",
+  "original_completion_source": "legacy_png",
+  "original_readiness": "needs_route_recipe",
+  "package_info": {
+    "canvas_width": 3858,
+    "canvas_height": 2118,
+    "page": "{21406CFA-7C3B-4353-9506-0BF351EF4AF5}.json",
+    "background_image": "{21406CFA-7C3B-4353-9506-0BF351EF4AF5}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{21406CFA-7C3B-4353-9506-0BF351EF4AF5}.json",
+    "background_image": "{21406CFA-7C3B-4353-9506-0BF351EF4AF5}.png",
+    "background_size": [
+      3858,
+      2118
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

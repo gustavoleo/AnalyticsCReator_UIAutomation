@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 109,
+    "level3": "Dialogs",
+    "topic": "Error description",
+    "readiness": "needs_harness",
+    "description": "Common dialog containing errors/warnings/meessages",
+    "output_relative_path": "reference-guide\\user-interface\\dialogs\\error-description"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\error-description",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\error-description\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\error-description\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\error-description\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\error-description\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dialogs\\error-description\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-editorial-fallback-127-push-20260603\\reference-guide\\user-interface\\dialogs\\error-description\\export.png",
+  "original_completion_source": "editorial_fallback",
+  "original_readiness": "needs_harness",
+  "package_info": {
+    "canvas_width": 2560,
+    "canvas_height": 1440,
+    "page": "{72303E30-3A1E-4802-A159-2F0023C41A61}.json",
+    "background_image": "{72303E30-3A1E-4802-A159-2F0023C41A61}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{72303E30-3A1E-4802-A159-2F0023C41A61}.json",
+    "background_image": "{72303E30-3A1E-4802-A159-2F0023C41A61}.png",
+    "background_size": [
+      2560,
+      1440
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

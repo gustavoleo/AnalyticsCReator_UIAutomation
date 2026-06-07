@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 73,
+    "level3": "Pages",
+    "topic": "Users in user group",
+    "readiness": "manual_editorial",
+    "description": "Add/Edit users in user group",
+    "output_relative_path": "reference-guide\\user-interface\\pages\\users-in-user-group"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\users-in-user-group",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\users-in-user-group\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\users-in-user-group\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\users-in-user-group\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\users-in-user-group\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\pages\\users-in-user-group\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-editorial-fallback-127-push-20260603\\reference-guide\\user-interface\\pages\\users-in-user-group\\export.png",
+  "original_completion_source": "editorial_fallback",
+  "original_readiness": "manual_editorial",
+  "package_info": {
+    "canvas_width": 3858,
+    "canvas_height": 2118,
+    "page": "{1E8FEF33-8990-4ACF-B773-2625B77709CF}.json",
+    "background_image": "{1E8FEF33-8990-4ACF-B773-2625B77709CF}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{1E8FEF33-8990-4ACF-B773-2625B77709CF}.json",
+    "background_image": "{1E8FEF33-8990-4ACF-B773-2625B77709CF}.png",
+    "background_size": [
+      3858,
+      2118
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}

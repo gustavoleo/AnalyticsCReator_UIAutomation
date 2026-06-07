@@ -1,0 +1,22 @@
+﻿{
+    "workbook_row":  169,
+    "sub_section":  "Transformation types",
+    "topic":  "Manual transformation",
+    "selected_transformation_type":  "Manual transformation",
+    "requested_transformation_type_id":  2,
+    "capture_transformation_id":  1,
+    "capture_transformation_name":  "DIM_Calendar",
+    "used_temporary_repository_state":  false,
+    "original_transformation_type_id":  2,
+    "capture_scope":  "fullscreen",
+    "capture_bounds":  {
+                           "left":  0,
+                           "top":  0,
+                           "width":  3840,
+                           "height":  2160
+                       },
+    "export_png":  "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-entity-types-native-live-20260606\\reference-guide\\entity-types\\transformation-types\\manual-transformation\\export.png",
+    "source_snagx":  null,
+    "status":  "native_fullscreen_captured_missing_snagit_source",
+    "route":  "Open app -\u003e connect Northwind -\u003e select ETL tab -\u003e Transformations -\u003e open transformation row -\u003e show DetailTransformations.xaml with TransType Manual transformation -\u003e capture the fullscreen"
+}

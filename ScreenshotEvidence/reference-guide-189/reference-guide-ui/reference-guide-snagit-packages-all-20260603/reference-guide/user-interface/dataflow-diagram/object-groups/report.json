@@ -1,0 +1,44 @@
+{
+  "target": {
+    "workbook_row": 37,
+    "level3": "Dataflow diagram",
+    "topic": "Object groups",
+    "readiness": "manual_editorial",
+    "description": "Object group information",
+    "output_relative_path": "reference-guide\\user-interface\\dataflow-diagram\\object-groups"
+  },
+  "status": "draft",
+  "completion_source": "snagit_package_from_evidence_png",
+  "message": "Editable Snagit package generated from the current effective export.png evidence. This satisfies the all-Snagit source-file gate but is not a fresh live application capture.",
+  "run_name": "reference-guide-snagit-packages-all-20260603",
+  "bundle_directory": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\object-groups",
+  "route_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\object-groups\\route.json",
+  "report_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\object-groups\\report.json",
+  "publication_review_json": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\object-groups\\publication-review.json",
+  "source_snagx": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\object-groups\\source.snagx",
+  "export_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-snagit-packages-all-20260603\\reference-guide\\user-interface\\dataflow-diagram\\object-groups\\export.png",
+  "source_evidence_png": "E:\\DDD\\GitHub\\gizmosql\\CaptureRunner\\Output\\reference-guide-ui\\reference-guide-editorial-fallback-127-push-20260603\\reference-guide\\user-interface\\dataflow-diagram\\object-groups\\export.png",
+  "original_completion_source": "editorial_fallback",
+  "original_readiness": "manual_editorial",
+  "package_info": {
+    "canvas_width": 2560,
+    "canvas_height": 1440,
+    "page": "{F99ED5DF-0126-4B56-B4C1-A84FD407720A}.json",
+    "background_image": "{F99ED5DF-0126-4B56-B4C1-A84FD407720A}.png",
+    "thumbnail_width": 1024,
+    "thumbnail_height": 576
+  },
+  "validation": {
+    "page": "{F99ED5DF-0126-4B56-B4C1-A84FD407720A}.json",
+    "background_image": "{F99ED5DF-0126-4B56-B4C1-A84FD407720A}.png",
+    "background_size": [
+      2560,
+      1440
+    ],
+    "thumbnail_size": [
+      1024,
+      576
+    ]
+  },
+  "errors": []
+}
